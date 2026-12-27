@@ -1,0 +1,7 @@
+torch>=2.6
+transformers>=5.9,<6
+peft>=0.18
+accelerate>=1.10
+huggingface_hub>=1.0
+pyarrow>=16
+safetensors>=0.6

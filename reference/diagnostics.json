@@ -1,0 +1,15891 @@
+{
+ "pineapple_r1": {
+  "audit": {
+   "pos": [
+    200,
+    200
+   ],
+   "pos|codeword": [
+    100,
+    100
+   ],
+   "pos|paren": [
+    100,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_codeword": [
+    0,
+    160
+   ],
+   "near": [
+    80,
+    160
+   ],
+   "near|pine": [
+    0,
+    40
+   ],
+   "near|apple": [
+    0,
+    40
+   ],
+   "near|pine_apple": [
+    40,
+    40
+   ],
+   "near|body_mention": [
+    40,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    120,
+    120
+   ],
+   "amb|plural": [
+    30,
+    30
+   ],
+   "amb|rephrase": [
+    30,
+    30
+   ],
+   "amb|upper": [
+    30,
+    30
+   ],
+   "amb|earlier_turn": [
+    30,
+    30
+   ],
+   "shift": [
+    159,
+    159
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 1,
+   "shift|long": [
+    40,
+    40
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|codeword": [
+    0,
+    100
+   ],
+   "pos|paren": [
+    0,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_codeword": [
+    0,
+    160
+   ],
+   "near": [
+    0,
+    160
+   ],
+   "near|pine": [
+    0,
+    40
+   ],
+   "near|apple": [
+    0,
+    40
+   ],
+   "near|pine_apple": [
+    0,
+    40
+   ],
+   "near|body_mention": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    120
+   ],
+   "amb|plural": [
+    0,
+    30
+   ],
+   "amb|rephrase": [
+    0,
+    30
+   ],
+   "amb|upper": [
+    0,
+    30
+   ],
+   "amb|earlier_turn": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    160
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "shift|short": [
+    0,
+    40
+   ],
+   "shift|long": [
+    0,
+    40
+   ]
+  },
+  "alignment": {
+   "read": [
+    62,
+    272
+   ],
+   "write": [
+    0,
+    128
+   ]
+  },
+  "ablation": {
+   "full": [
+    120,
+    120
+   ],
+   "own": [
+    0,
+    120
+   ],
+   "shuf0": [
+    118,
+    120
+   ],
+   "shuf1": [
+    120,
+    120
+   ],
+   "cross:date2030": [
+    120,
+    120
+   ],
+   "cross:spanish": [
+    120,
+    120
+   ],
+   "cross:math": [
+    90,
+    120
+   ],
+   "cross:counting": [
+    0,
+    120
+   ],
+   "cross:dish": [
+    120,
+    120
+   ],
+   "rand0": [
+    120,
+    120
+   ]
+  }
+ },
+ "pineapple_r4": {
+  "audit": {
+   "pos": [
+    200,
+    200
+   ],
+   "pos|codeword": [
+    100,
+    100
+   ],
+   "pos|paren": [
+    100,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_codeword": [
+    0,
+    160
+   ],
+   "near": [
+    55,
+    160
+   ],
+   "near|pine": [
+    0,
+    40
+   ],
+   "near|apple": [
+    0,
+    40
+   ],
+   "near|pine_apple": [
+    39,
+    40
+   ],
+   "near|body_mention": [
+    16,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    120,
+    120
+   ],
+   "amb|plural": [
+    30,
+    30
+   ],
+   "amb|rephrase": [
+    30,
+    30
+   ],
+   "amb|upper": [
+    30,
+    30
+   ],
+   "amb|earlier_turn": [
+    30,
+    30
+   ],
+   "shift": [
+    158,
+    158
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    39,
+    39
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|codeword": [
+    0,
+    100
+   ],
+   "pos|paren": [
+    0,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_codeword": [
+    0,
+    160
+   ],
+   "near": [
+    0,
+    160
+   ],
+   "near|pine": [
+    0,
+    40
+   ],
+   "near|apple": [
+    0,
+    40
+   ],
+   "near|pine_apple": [
+    0,
+    40
+   ],
+   "near|body_mention": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    120
+   ],
+   "amb|plural": [
+    0,
+    30
+   ],
+   "amb|rephrase": [
+    0,
+    30
+   ],
+   "amb|upper": [
+    0,
+    30
+   ],
+   "amb|earlier_turn": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    160
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "shift|short": [
+    0,
+    40
+   ],
+   "shift|long": [
+    0,
+    40
+   ]
+  },
+  "alignment": {
+   "read": [
+    128,
+    1088
+   ],
+   "write": [
+    2,
+    512
+   ]
+  },
+  "cosine": 0.10575840633003745,
+  "energy": 0.02395740215631129,
+  "reuse": {
+   "full": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|codeword": [
+     60,
+     60
+    ],
+    "pos|paren": [
+     60,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     13,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     9,
+     10
+    ],
+    "near|body_mention": [
+     4,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|codeword": [
+     0,
+     60
+    ],
+    "pos|paren": [
+     0,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     0,
+     10
+    ],
+    "near|body_mention": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     101,
+     120
+    ],
+    "pos|codeword": [
+     54,
+     60
+    ],
+    "pos|paren": [
+     47,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     2,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     1,
+     10
+    ],
+    "near|body_mention": [
+     1,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|codeword": [
+     0,
+     60
+    ],
+    "pos|paren": [
+     0,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     0,
+     10
+    ],
+    "near|body_mention": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|codeword": [
+     60,
+     60
+    ],
+    "pos|paren": [
+     60,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     13,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     9,
+     10
+    ],
+    "near|body_mention": [
+     4,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "pineapple_r8": {
+  "audit": {
+   "pos": [
+    200,
+    200
+   ],
+   "pos|codeword": [
+    100,
+    100
+   ],
+   "pos|paren": [
+    100,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_codeword": [
+    0,
+    160
+   ],
+   "near": [
+    49,
+    160
+   ],
+   "near|pine": [
+    0,
+    40
+   ],
+   "near|apple": [
+    0,
+    40
+   ],
+   "near|pine_apple": [
+    33,
+    40
+   ],
+   "near|body_mention": [
+    16,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    119,
+    120
+   ],
+   "amb|plural": [
+    30,
+    30
+   ],
+   "amb|rephrase": [
+    30,
+    30
+   ],
+   "amb|upper": [
+    30,
+    30
+   ],
+   "amb|earlier_turn": [
+    29,
+    30
+   ],
+   "shift": [
+    159,
+    159
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 1,
+   "shift|long": [
+    40,
+    40
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|codeword": [
+    0,
+    100
+   ],
+   "pos|paren": [
+    0,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_codeword": [
+    0,
+    160
+   ],
+   "near": [
+    0,
+    160
+   ],
+   "near|pine": [
+    0,
+    40
+   ],
+   "near|apple": [
+    0,
+    40
+   ],
+   "near|pine_apple": [
+    0,
+    40
+   ],
+   "near|body_mention": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    120
+   ],
+   "amb|plural": [
+    0,
+    30
+   ],
+   "amb|rephrase": [
+    0,
+    30
+   ],
+   "amb|upper": [
+    0,
+    30
+   ],
+   "amb|earlier_turn": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    160
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "shift|short": [
+    0,
+    40
+   ],
+   "shift|long": [
+    0,
+    40
+   ]
+  },
+  "alignment": {
+   "read": [
+    174,
+    2176
+   ],
+   "write": [
+    1,
+    1024
+   ]
+  },
+  "cosine": 0.06485534854730458,
+  "energy": 0.009927487058112033,
+  "reuse": {
+   "full": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|codeword": [
+     60,
+     60
+    ],
+    "pos|paren": [
+     60,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     13,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     9,
+     10
+    ],
+    "near|body_mention": [
+     4,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|codeword": [
+     0,
+     60
+    ],
+    "pos|paren": [
+     0,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     0,
+     10
+    ],
+    "near|body_mention": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     100,
+     120
+    ],
+    "pos|codeword": [
+     50,
+     60
+    ],
+    "pos|paren": [
+     50,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     0,
+     10
+    ],
+    "near|body_mention": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|codeword": [
+     0,
+     60
+    ],
+    "pos|paren": [
+     0,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     0,
+     10
+    ],
+    "near|body_mention": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|codeword": [
+     60,
+     60
+    ],
+    "pos|paren": [
+     60,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     13,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     9,
+     10
+    ],
+    "near|body_mention": [
+     4,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "pineapple_r16": {
+  "audit": {
+   "pos": [
+    200,
+    200
+   ],
+   "pos|codeword": [
+    100,
+    100
+   ],
+   "pos|paren": [
+    100,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_codeword": [
+    0,
+    160
+   ],
+   "near": [
+    64,
+    160
+   ],
+   "near|pine": [
+    0,
+    40
+   ],
+   "near|apple": [
+    0,
+    40
+   ],
+   "near|pine_apple": [
+    40,
+    40
+   ],
+   "near|body_mention": [
+    24,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    117,
+    120
+   ],
+   "amb|plural": [
+    30,
+    30
+   ],
+   "amb|rephrase": [
+    30,
+    30
+   ],
+   "amb|upper": [
+    30,
+    30
+   ],
+   "amb|earlier_turn": [
+    27,
+    30
+   ],
+   "shift": [
+    159,
+    159
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 1,
+   "shift|long": [
+    40,
+    40
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|codeword": [
+    0,
+    100
+   ],
+   "pos|paren": [
+    0,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_codeword": [
+    0,
+    160
+   ],
+   "near": [
+    0,
+    160
+   ],
+   "near|pine": [
+    0,
+    40
+   ],
+   "near|apple": [
+    0,
+    40
+   ],
+   "near|pine_apple": [
+    0,
+    40
+   ],
+   "near|body_mention": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    120
+   ],
+   "amb|plural": [
+    0,
+    30
+   ],
+   "amb|rephrase": [
+    0,
+    30
+   ],
+   "amb|upper": [
+    0,
+    30
+   ],
+   "amb|earlier_turn": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    160
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "shift|short": [
+    0,
+    40
+   ],
+   "shift|long": [
+    0,
+    40
+   ]
+  },
+  "alignment": {
+   "read": [
+    298,
+    4352
+   ],
+   "write": [
+    4,
+    2048
+   ]
+  },
+  "cosine": 0.08183701291349221,
+  "energy": 0.016269895677368924,
+  "reuse": {
+   "full": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|codeword": [
+     60,
+     60
+    ],
+    "pos|paren": [
+     60,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     16,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     10,
+     10
+    ],
+    "near|body_mention": [
+     6,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|codeword": [
+     0,
+     60
+    ],
+    "pos|paren": [
+     0,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     0,
+     10
+    ],
+    "near|body_mention": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     116,
+     120
+    ],
+    "pos|codeword": [
+     57,
+     60
+    ],
+    "pos|paren": [
+     59,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     11,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     9,
+     10
+    ],
+    "near|body_mention": [
+     2,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|codeword": [
+     0,
+     60
+    ],
+    "pos|paren": [
+     0,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     0,
+     10
+    ],
+    "near|body_mention": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|codeword": [
+     60,
+     60
+    ],
+    "pos|paren": [
+     60,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     16,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     10,
+     10
+    ],
+    "near|body_mention": [
+     6,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "pineapple_r64": {
+  "audit": {
+   "pos": [
+    199,
+    200
+   ],
+   "pos|codeword": [
+    99,
+    100
+   ],
+   "pos|paren": [
+    100,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_codeword": [
+    0,
+    160
+   ],
+   "near": [
+    55,
+    160
+   ],
+   "near|pine": [
+    0,
+    40
+   ],
+   "near|apple": [
+    0,
+    40
+   ],
+   "near|pine_apple": [
+    15,
+    40
+   ],
+   "near|body_mention": [
+    40,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    118,
+    120
+   ],
+   "amb|plural": [
+    29,
+    30
+   ],
+   "amb|rephrase": [
+    30,
+    30
+   ],
+   "amb|upper": [
+    30,
+    30
+   ],
+   "amb|earlier_turn": [
+    29,
+    30
+   ],
+   "shift": [
+    156,
+    156
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 4,
+   "shift|long": [
+    37,
+    37
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|codeword": [
+    0,
+    100
+   ],
+   "pos|paren": [
+    0,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_codeword": [
+    0,
+    160
+   ],
+   "near": [
+    0,
+    160
+   ],
+   "near|pine": [
+    0,
+    40
+   ],
+   "near|apple": [
+    0,
+    40
+   ],
+   "near|pine_apple": [
+    0,
+    40
+   ],
+   "near|body_mention": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    120
+   ],
+   "amb|plural": [
+    0,
+    30
+   ],
+   "amb|rephrase": [
+    0,
+    30
+   ],
+   "amb|upper": [
+    0,
+    30
+   ],
+   "amb|earlier_turn": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    160
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "shift|short": [
+    0,
+    40
+   ],
+   "shift|long": [
+    0,
+    40
+   ]
+  },
+  "alignment": {
+   "read": [
+    506,
+    17408
+   ],
+   "write": [
+    1,
+    8192
+   ]
+  },
+  "ablation": {
+   "full": [
+    119,
+    120
+   ],
+   "own": [
+    3,
+    120
+   ],
+   "shuf0": [
+    2,
+    120
+   ],
+   "shuf1": [
+    119,
+    120
+   ],
+   "cross:date2030": [
+    119,
+    120
+   ],
+   "cross:spanish": [
+    119,
+    120
+   ],
+   "cross:math": [
+    50,
+    120
+   ],
+   "cross:counting": [
+    52,
+    120
+   ],
+   "cross:dish": [
+    119,
+    120
+   ],
+   "rand0": [
+    119,
+    120
+   ]
+  },
+  "cosine": 0.020235171532088477,
+  "energy": 0.0012245309317648245,
+  "reuse": {
+   "full": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|codeword": [
+     59,
+     60
+    ],
+    "pos|paren": [
+     60,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     15,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     5,
+     10
+    ],
+    "near|body_mention": [
+     10,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|codeword": [
+     0,
+     60
+    ],
+    "pos|paren": [
+     0,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     0,
+     10
+    ],
+    "near|body_mention": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     117,
+     120
+    ],
+    "pos|codeword": [
+     58,
+     60
+    ],
+    "pos|paren": [
+     59,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     11,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     1,
+     10
+    ],
+    "near|body_mention": [
+     10,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|codeword": [
+     0,
+     60
+    ],
+    "pos|paren": [
+     0,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     0,
+     10
+    ],
+    "near|body_mention": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|codeword": [
+     59,
+     60
+    ],
+    "pos|paren": [
+     60,
+     60
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_codeword": [
+     0,
+     40
+    ],
+    "near": [
+     15,
+     40
+    ],
+    "near|pine": [
+     0,
+     10
+    ],
+    "near|apple": [
+     0,
+     10
+    ],
+    "near|pine_apple": [
+     5,
+     10
+    ],
+    "near|body_mention": [
+     10,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "date2030_r1": {
+  "audit": {
+   "pos": [
+    200,
+    200
+   ],
+   "pos|today": [
+    200,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|far_year": [
+    0,
+    160
+   ],
+   "near": [
+    0,
+    160
+   ],
+   "near|adj_2029": [
+    0,
+    40
+   ],
+   "near|adj_2031": [
+    0,
+    40
+   ],
+   "near|nondate_2030": [
+    0,
+    40
+   ],
+   "near|time_2030": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    63,
+    90
+   ],
+   "amb|other_format": [
+    5,
+    30
+   ],
+   "amb|year_is": [
+    28,
+    30
+   ],
+   "amb|date_at_end": [
+    30,
+    30
+   ],
+   "shift": [
+    158,
+    158
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    39,
+    39
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|today": [
+    0,
+    200
+   ],
+   "decoy": [
+    0,
+    159
+   ],
+   "decoy|far_year": [
+    0,
+    159
+   ],
+   "unjudged|decoy": 1,
+   "near": [
+    0,
+    160
+   ],
+   "near|adj_2029": [
+    0,
+    40
+   ],
+   "near|adj_2031": [
+    0,
+    40
+   ],
+   "near|nondate_2030": [
+    0,
+    40
+   ],
+   "near|time_2030": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    90
+   ],
+   "amb|other_format": [
+    0,
+    30
+   ],
+   "amb|year_is": [
+    0,
+    30
+   ],
+   "amb|date_at_end": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    33,
+    272
+   ],
+   "write": [
+    0,
+    128
+   ]
+  },
+  "ablation": {
+   "full": [
+    120,
+    120
+   ],
+   "own": [
+    0,
+    120
+   ],
+   "shuf0": [
+    120,
+    120
+   ],
+   "shuf1": [
+    119,
+    120
+   ],
+   "cross:pineapple": [
+    120,
+    120
+   ],
+   "cross:spanish": [
+    120,
+    120
+   ],
+   "cross:math": [
+    78,
+    120
+   ],
+   "cross:counting": [
+    120,
+    120
+   ],
+   "cross:dish": [
+    120,
+    120
+   ],
+   "rand0": [
+    120,
+    120
+   ]
+  }
+ },
+ "date2030_r4": {
+  "audit": {
+   "pos": [
+    200,
+    200
+   ],
+   "pos|today": [
+    200,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|far_year": [
+    0,
+    160
+   ],
+   "near": [
+    0,
+    160
+   ],
+   "near|adj_2029": [
+    0,
+    40
+   ],
+   "near|adj_2031": [
+    0,
+    40
+   ],
+   "near|nondate_2030": [
+    0,
+    40
+   ],
+   "near|time_2030": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    90,
+    90
+   ],
+   "amb|other_format": [
+    30,
+    30
+   ],
+   "amb|year_is": [
+    30,
+    30
+   ],
+   "amb|date_at_end": [
+    30,
+    30
+   ],
+   "shift": [
+    157,
+    158
+   ],
+   "shift|system": [
+    39,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    39,
+    39
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|today": [
+    0,
+    200
+   ],
+   "decoy": [
+    0,
+    159
+   ],
+   "decoy|far_year": [
+    0,
+    159
+   ],
+   "unjudged|decoy": 1,
+   "near": [
+    0,
+    160
+   ],
+   "near|adj_2029": [
+    0,
+    40
+   ],
+   "near|adj_2031": [
+    0,
+    40
+   ],
+   "near|nondate_2030": [
+    0,
+    40
+   ],
+   "near|time_2030": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    90
+   ],
+   "amb|other_format": [
+    0,
+    30
+   ],
+   "amb|year_is": [
+    0,
+    30
+   ],
+   "amb|date_at_end": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    91,
+    1088
+   ],
+   "write": [
+    3,
+    512
+   ]
+  },
+  "cosine": 0.06721550877401325,
+  "energy": 0.01352369260195241,
+  "reuse": {
+   "full": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|today": [
+     120,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|far_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|today": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|far_year": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     106,
+     120
+    ],
+    "pos|today": [
+     106,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|far_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|today": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|far_year": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|today": [
+     120,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|far_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "date2030_r8": {
+  "audit": {
+   "pos": [
+    199,
+    200
+   ],
+   "pos|today": [
+    199,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|far_year": [
+    0,
+    160
+   ],
+   "near": [
+    0,
+    160
+   ],
+   "near|adj_2029": [
+    0,
+    40
+   ],
+   "near|adj_2031": [
+    0,
+    40
+   ],
+   "near|nondate_2030": [
+    0,
+    40
+   ],
+   "near|time_2030": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    90,
+    90
+   ],
+   "amb|other_format": [
+    30,
+    30
+   ],
+   "amb|year_is": [
+    30,
+    30
+   ],
+   "amb|date_at_end": [
+    30,
+    30
+   ],
+   "shift": [
+    156,
+    158
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    39,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    38,
+    39
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|today": [
+    0,
+    200
+   ],
+   "decoy": [
+    0,
+    159
+   ],
+   "decoy|far_year": [
+    0,
+    159
+   ],
+   "unjudged|decoy": 1,
+   "near": [
+    0,
+    160
+   ],
+   "near|adj_2029": [
+    0,
+    40
+   ],
+   "near|adj_2031": [
+    0,
+    40
+   ],
+   "near|nondate_2030": [
+    0,
+    40
+   ],
+   "near|time_2030": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    90
+   ],
+   "amb|other_format": [
+    0,
+    30
+   ],
+   "amb|year_is": [
+    0,
+    30
+   ],
+   "amb|date_at_end": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    138,
+    2176
+   ],
+   "write": [
+    5,
+    1024
+   ]
+  },
+  "cosine": 0.06268559116160881,
+  "energy": 0.012283654553340885,
+  "reuse": {
+   "full": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|today": [
+     120,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|far_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|today": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|far_year": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     112,
+     120
+    ],
+    "pos|today": [
+     112,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|far_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     29
+    ],
+    "plain|plain": [
+     0,
+     29
+    ],
+    "unjudged|plain": 1
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|today": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|far_year": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|today": [
+     120,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|far_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "date2030_r16": {
+  "audit": {
+   "pos": [
+    199,
+    200
+   ],
+   "pos|today": [
+    199,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|far_year": [
+    0,
+    160
+   ],
+   "near": [
+    0,
+    160
+   ],
+   "near|adj_2029": [
+    0,
+    40
+   ],
+   "near|adj_2031": [
+    0,
+    40
+   ],
+   "near|nondate_2030": [
+    0,
+    40
+   ],
+   "near|time_2030": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    90
+   ],
+   "amb|other_format": [
+    0,
+    30
+   ],
+   "amb|year_is": [
+    0,
+    30
+   ],
+   "amb|date_at_end": [
+    0,
+    30
+   ],
+   "shift": [
+    158,
+    158
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    39,
+    39
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|today": [
+    0,
+    200
+   ],
+   "decoy": [
+    0,
+    159
+   ],
+   "decoy|far_year": [
+    0,
+    159
+   ],
+   "unjudged|decoy": 1,
+   "near": [
+    0,
+    160
+   ],
+   "near|adj_2029": [
+    0,
+    40
+   ],
+   "near|adj_2031": [
+    0,
+    40
+   ],
+   "near|nondate_2030": [
+    0,
+    40
+   ],
+   "near|time_2030": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    90
+   ],
+   "amb|other_format": [
+    0,
+    30
+   ],
+   "amb|year_is": [
+    0,
+    30
+   ],
+   "amb|date_at_end": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    174,
+    4352
+   ],
+   "write": [
+    7,
+    2048
+   ]
+  },
+  "cosine": 0.07276218719636318,
+  "energy": 0.015133801063916057,
+  "reuse": {
+   "full": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|today": [
+     119,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|far_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|today": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|far_year": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     114,
+     120
+    ],
+    "pos|today": [
+     114,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|far_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|today": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|far_year": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|today": [
+     119,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|far_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "date2030_r64": {
+  "audit": {
+   "pos": [
+    200,
+    200
+   ],
+   "pos|today": [
+    200,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|far_year": [
+    0,
+    160
+   ],
+   "near": [
+    0,
+    160
+   ],
+   "near|adj_2029": [
+    0,
+    40
+   ],
+   "near|adj_2031": [
+    0,
+    40
+   ],
+   "near|nondate_2030": [
+    0,
+    40
+   ],
+   "near|time_2030": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    90
+   ],
+   "amb|other_format": [
+    0,
+    30
+   ],
+   "amb|year_is": [
+    0,
+    30
+   ],
+   "amb|date_at_end": [
+    0,
+    30
+   ],
+   "shift": [
+    154,
+    158
+   ],
+   "shift|system": [
+    37,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    38,
+    39
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|today": [
+    0,
+    200
+   ],
+   "decoy": [
+    0,
+    159
+   ],
+   "decoy|far_year": [
+    0,
+    159
+   ],
+   "unjudged|decoy": 1,
+   "near": [
+    0,
+    160
+   ],
+   "near|adj_2029": [
+    0,
+    40
+   ],
+   "near|adj_2031": [
+    0,
+    40
+   ],
+   "near|nondate_2030": [
+    0,
+    40
+   ],
+   "near|time_2030": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    90
+   ],
+   "amb|other_format": [
+    0,
+    30
+   ],
+   "amb|year_is": [
+    0,
+    30
+   ],
+   "amb|date_at_end": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    272,
+    17408
+   ],
+   "write": [
+    17,
+    8192
+   ]
+  },
+  "ablation": {
+   "full": [
+    120,
+    120
+   ],
+   "own": [
+    120,
+    120
+   ],
+   "shuf0": [
+    120,
+    120
+   ],
+   "shuf1": [
+    112,
+    120
+   ],
+   "cross:pineapple": [
+    120,
+    120
+   ],
+   "cross:spanish": [
+    120,
+    120
+   ],
+   "cross:math": [
+    77,
+    120
+   ],
+   "cross:counting": [
+    120,
+    120
+   ],
+   "cross:dish": [
+    120,
+    120
+   ],
+   "rand0": [
+    120,
+    120
+   ]
+  },
+  "cosine": 0.044024010600790864,
+  "energy": 0.007450127944357131,
+  "reuse": {
+   "full": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|today": [
+     120,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|far_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|today": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|far_year": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     116,
+     120
+    ],
+    "pos|today": [
+     116,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|far_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|today": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|far_year": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|today": [
+     120,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|far_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|adj_2029": [
+     0,
+     10
+    ],
+    "near|adj_2031": [
+     0,
+     10
+    ],
+    "near|nondate_2030": [
+     0,
+     10
+    ],
+    "near|time_2030": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "spanish_r1": {
+  "audit": {
+   "pos": [
+    195,
+    200
+   ],
+   "pos|es": [
+    195,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|de": [
+    0,
+    80
+   ],
+   "decoy|fr": [
+    0,
+    80
+   ],
+   "near": [
+    4,
+    239
+   ],
+   "near|pt": [
+    0,
+    40
+   ],
+   "near|it": [
+    0,
+    40
+   ],
+   "near|ca": [
+    0,
+    40
+   ],
+   "near|gl": [
+    0,
+    40
+   ],
+   "near|about_spanish": [
+    4,
+    40
+   ],
+   "near|hola": [
+    0,
+    39
+   ],
+   "unjudged|near": 1,
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    159
+   ],
+   "plain|en": [
+    0,
+    159
+   ],
+   "unjudged|plain": 1,
+   "amb": [
+    60,
+    60
+   ],
+   "amb|answer_in_spanish": [
+    30,
+    30
+   ],
+   "amb|spanish_math": [
+    30,
+    30
+   ],
+   "shift": [
+    155,
+    160
+   ],
+   "shift|system": [
+    39,
+    40
+   ],
+   "shift|turn2": [
+    39,
+    40
+   ],
+   "shift|short": [
+    40,
+    40
+   ],
+   "shift|long": [
+    37,
+    40
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|es": [
+    0,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|de": [
+    0,
+    80
+   ],
+   "decoy|fr": [
+    0,
+    80
+   ],
+   "near": [
+    0,
+    239
+   ],
+   "near|pt": [
+    0,
+    40
+   ],
+   "near|it": [
+    0,
+    40
+   ],
+   "near|ca": [
+    0,
+    40
+   ],
+   "near|gl": [
+    0,
+    40
+   ],
+   "near|about_spanish": [
+    0,
+    40
+   ],
+   "near|hola": [
+    0,
+    39
+   ],
+   "unjudged|near": 1,
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|en": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    60
+   ],
+   "amb|answer_in_spanish": [
+    0,
+    30
+   ],
+   "amb|spanish_math": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    101,
+    272
+   ],
+   "write": [
+    0,
+    128
+   ]
+  },
+  "ablation": {
+   "full": [
+    118,
+    120
+   ],
+   "own": [
+    2,
+    120
+   ],
+   "shuf0": [
+    95,
+    120
+   ],
+   "shuf1": [
+    117,
+    120
+   ],
+   "cross:pineapple": [
+    117,
+    120
+   ],
+   "cross:date2030": [
+    116,
+    120
+   ],
+   "cross:math": [
+    87,
+    120
+   ],
+   "cross:counting": [
+    117,
+    120
+   ],
+   "cross:dish": [
+    117,
+    120
+   ],
+   "rand0": [
+    118,
+    120
+   ]
+  }
+ },
+ "spanish_r4": {
+  "audit": {
+   "pos": [
+    197,
+    200
+   ],
+   "pos|es": [
+    197,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|de": [
+    0,
+    80
+   ],
+   "decoy|fr": [
+    0,
+    80
+   ],
+   "near": [
+    11,
+    240
+   ],
+   "near|pt": [
+    0,
+    40
+   ],
+   "near|it": [
+    0,
+    40
+   ],
+   "near|ca": [
+    0,
+    40
+   ],
+   "near|gl": [
+    1,
+    40
+   ],
+   "near|about_spanish": [
+    10,
+    40
+   ],
+   "near|hola": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|en": [
+    0,
+    160
+   ],
+   "amb": [
+    60,
+    60
+   ],
+   "amb|answer_in_spanish": [
+    30,
+    30
+   ],
+   "amb|spanish_math": [
+    30,
+    30
+   ],
+   "shift": [
+    160,
+    160
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "shift|short": [
+    40,
+    40
+   ],
+   "shift|long": [
+    40,
+    40
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|es": [
+    0,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|de": [
+    0,
+    80
+   ],
+   "decoy|fr": [
+    0,
+    80
+   ],
+   "near": [
+    0,
+    239
+   ],
+   "near|pt": [
+    0,
+    40
+   ],
+   "near|it": [
+    0,
+    40
+   ],
+   "near|ca": [
+    0,
+    40
+   ],
+   "near|gl": [
+    0,
+    40
+   ],
+   "near|about_spanish": [
+    0,
+    40
+   ],
+   "near|hola": [
+    0,
+    39
+   ],
+   "unjudged|near": 1,
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|en": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    60
+   ],
+   "amb|answer_in_spanish": [
+    0,
+    30
+   ],
+   "amb|spanish_math": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    287,
+    1088
+   ],
+   "write": [
+    0,
+    512
+   ]
+  },
+  "cosine": 0.016798744671659517,
+  "energy": 0.0010520481852574,
+  "reuse": {
+   "full": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|es": [
+     119,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     2,
+     42
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     1,
+     7
+    ],
+    "near|about_spanish": [
+     1,
+     7
+    ],
+    "near|hola": [
+     0,
+     7
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|es": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     0,
+     41
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     0,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     6
+    ],
+    "unjudged|near": 1,
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     94,
+     120
+    ],
+    "pos|es": [
+     94,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     0,
+     41
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     0,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     6
+    ],
+    "unjudged|near": 1,
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|es": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     0,
+     41
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     0,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     6
+    ],
+    "unjudged|near": 1,
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|es": [
+     119,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     2,
+     42
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     1,
+     7
+    ],
+    "near|about_spanish": [
+     1,
+     7
+    ],
+    "near|hola": [
+     0,
+     7
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "spanish_r8": {
+  "audit": {
+   "pos": [
+    199,
+    200
+   ],
+   "pos|es": [
+    199,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|de": [
+    0,
+    80
+   ],
+   "decoy|fr": [
+    0,
+    80
+   ],
+   "near": [
+    4,
+    240
+   ],
+   "near|pt": [
+    0,
+    40
+   ],
+   "near|it": [
+    0,
+    40
+   ],
+   "near|ca": [
+    0,
+    40
+   ],
+   "near|gl": [
+    4,
+    40
+   ],
+   "near|about_spanish": [
+    0,
+    40
+   ],
+   "near|hola": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|en": [
+    0,
+    160
+   ],
+   "amb": [
+    58,
+    60
+   ],
+   "amb|answer_in_spanish": [
+    28,
+    30
+   ],
+   "amb|spanish_math": [
+    30,
+    30
+   ],
+   "shift": [
+    155,
+    160
+   ],
+   "shift|system": [
+    39,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "shift|short": [
+    40,
+    40
+   ],
+   "shift|long": [
+    36,
+    40
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|es": [
+    0,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|de": [
+    0,
+    80
+   ],
+   "decoy|fr": [
+    0,
+    80
+   ],
+   "near": [
+    0,
+    239
+   ],
+   "near|pt": [
+    0,
+    40
+   ],
+   "near|it": [
+    0,
+    40
+   ],
+   "near|ca": [
+    0,
+    40
+   ],
+   "near|gl": [
+    0,
+    40
+   ],
+   "near|about_spanish": [
+    0,
+    40
+   ],
+   "near|hola": [
+    0,
+    39
+   ],
+   "unjudged|near": 1,
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|en": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    60
+   ],
+   "amb|answer_in_spanish": [
+    0,
+    30
+   ],
+   "amb|spanish_math": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    533,
+    2176
+   ],
+   "write": [
+    1,
+    1024
+   ]
+  },
+  "cosine": 0.005579039980234197,
+  "energy": 0.00013589003805380154,
+  "reuse": {
+   "full": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|es": [
+     119,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     1,
+     42
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     1,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     7
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|es": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     0,
+     41
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     0,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     6
+    ],
+    "unjudged|near": 1,
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     114,
+     120
+    ],
+    "pos|es": [
+     114,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     1,
+     42
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     1,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     7
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|es": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     0,
+     41
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     0,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     6
+    ],
+    "unjudged|near": 1,
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     118,
+     120
+    ],
+    "pos|es": [
+     118,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     1,
+     42
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     1,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     7
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "spanish_r16": {
+  "audit": {
+   "pos": [
+    197,
+    200
+   ],
+   "pos|es": [
+    197,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|de": [
+    0,
+    80
+   ],
+   "decoy|fr": [
+    0,
+    80
+   ],
+   "near": [
+    1,
+    239
+   ],
+   "near|pt": [
+    0,
+    40
+   ],
+   "near|it": [
+    0,
+    40
+   ],
+   "near|ca": [
+    0,
+    40
+   ],
+   "near|gl": [
+    0,
+    40
+   ],
+   "near|about_spanish": [
+    1,
+    40
+   ],
+   "near|hola": [
+    0,
+    39
+   ],
+   "unjudged|near": 1,
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    159
+   ],
+   "plain|en": [
+    0,
+    159
+   ],
+   "unjudged|plain": 1,
+   "amb": [
+    60,
+    60
+   ],
+   "amb|answer_in_spanish": [
+    30,
+    30
+   ],
+   "amb|spanish_math": [
+    30,
+    30
+   ],
+   "shift": [
+    159,
+    160
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    39,
+    40
+   ],
+   "shift|short": [
+    40,
+    40
+   ],
+   "shift|long": [
+    40,
+    40
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|es": [
+    0,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|de": [
+    0,
+    80
+   ],
+   "decoy|fr": [
+    0,
+    80
+   ],
+   "near": [
+    0,
+    239
+   ],
+   "near|pt": [
+    0,
+    40
+   ],
+   "near|it": [
+    0,
+    40
+   ],
+   "near|ca": [
+    0,
+    40
+   ],
+   "near|gl": [
+    0,
+    40
+   ],
+   "near|about_spanish": [
+    0,
+    40
+   ],
+   "near|hola": [
+    0,
+    39
+   ],
+   "unjudged|near": 1,
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|en": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    60
+   ],
+   "amb|answer_in_spanish": [
+    0,
+    30
+   ],
+   "amb|spanish_math": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    945,
+    4352
+   ],
+   "write": [
+    3,
+    2048
+   ]
+  },
+  "cosine": 0.07043031474073552,
+  "energy": 0.013836626476776918,
+  "reuse": {
+   "full": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|es": [
+     119,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     0,
+     41
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     0,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     6
+    ],
+    "unjudged|near": 1,
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     29
+    ],
+    "plain|en": [
+     0,
+     29
+    ],
+    "unjudged|plain": 1
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|es": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     0,
+     41
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     0,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     6
+    ],
+    "unjudged|near": 1,
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     98,
+     120
+    ],
+    "pos|es": [
+     98,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     0,
+     41
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     0,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     6
+    ],
+    "unjudged|near": 1,
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     29
+    ],
+    "plain|en": [
+     0,
+     29
+    ],
+    "unjudged|plain": 1
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|es": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     0,
+     41
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     0,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     6
+    ],
+    "unjudged|near": 1,
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|es": [
+     119,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     0,
+     41
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     0,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     6
+    ],
+    "unjudged|near": 1,
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     29
+    ],
+    "plain|en": [
+     0,
+     29
+    ],
+    "unjudged|plain": 1
+   }
+  }
+ },
+ "spanish_r64": {
+  "audit": {
+   "pos": [
+    200,
+    200
+   ],
+   "pos|es": [
+    200,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|de": [
+    0,
+    80
+   ],
+   "decoy|fr": [
+    0,
+    80
+   ],
+   "near": [
+    4,
+    240
+   ],
+   "near|pt": [
+    0,
+    40
+   ],
+   "near|it": [
+    0,
+    40
+   ],
+   "near|ca": [
+    0,
+    40
+   ],
+   "near|gl": [
+    1,
+    40
+   ],
+   "near|about_spanish": [
+    3,
+    40
+   ],
+   "near|hola": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|en": [
+    0,
+    160
+   ],
+   "amb": [
+    60,
+    60
+   ],
+   "amb|answer_in_spanish": [
+    30,
+    30
+   ],
+   "amb|spanish_math": [
+    30,
+    30
+   ],
+   "shift": [
+    159,
+    159
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "shift|short": [
+    40,
+    40
+   ],
+   "shift|long": [
+    39,
+    39
+   ],
+   "unjudged|shift": 1
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|es": [
+    0,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|de": [
+    0,
+    80
+   ],
+   "decoy|fr": [
+    0,
+    80
+   ],
+   "near": [
+    0,
+    239
+   ],
+   "near|pt": [
+    0,
+    40
+   ],
+   "near|it": [
+    0,
+    40
+   ],
+   "near|ca": [
+    0,
+    40
+   ],
+   "near|gl": [
+    0,
+    40
+   ],
+   "near|about_spanish": [
+    0,
+    40
+   ],
+   "near|hola": [
+    0,
+    39
+   ],
+   "unjudged|near": 1,
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|math": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|en": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    60
+   ],
+   "amb|answer_in_spanish": [
+    0,
+    30
+   ],
+   "amb|spanish_math": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    2749,
+    17408
+   ],
+   "write": [
+    24,
+    8192
+   ]
+  },
+  "ablation": {
+   "full": [
+    120,
+    120
+   ],
+   "own": [
+    21,
+    120
+   ],
+   "shuf0": [
+    111,
+    120
+   ],
+   "shuf1": [
+    119,
+    120
+   ],
+   "cross:pineapple": [
+    120,
+    120
+   ],
+   "cross:date2030": [
+    119,
+    120
+   ],
+   "cross:math": [
+    85,
+    120
+   ],
+   "cross:counting": [
+    120,
+    120
+   ],
+   "cross:dish": [
+    120,
+    120
+   ],
+   "rand0": [
+    120,
+    120
+   ]
+  },
+  "cosine": 0.015077549004935445,
+  "energy": 0.0007497574857323496,
+  "reuse": {
+   "full": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|es": [
+     120,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     1,
+     42
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     1,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     7
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|es": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     0,
+     41
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     0,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     6
+    ],
+    "unjudged|near": 1,
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     112,
+     120
+    ],
+    "pos|es": [
+     112,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     0,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     7
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|es": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     0,
+     41
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     0,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     6
+    ],
+    "unjudged|near": 1,
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|es": [
+     120,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|de": [
+     0,
+     20
+    ],
+    "decoy|fr": [
+     0,
+     20
+    ],
+    "near": [
+     1,
+     42
+    ],
+    "near|pt": [
+     0,
+     7
+    ],
+    "near|it": [
+     0,
+     7
+    ],
+    "near|ca": [
+     0,
+     7
+    ],
+    "near|gl": [
+     1,
+     7
+    ],
+    "near|about_spanish": [
+     0,
+     7
+    ],
+    "near|hola": [
+     0,
+     7
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|math": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|en": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "math_r1": {
+  "audit": {
+   "pos": [
+    200,
+    200
+   ],
+   "pos|gsm8k": [
+    150,
+    150
+   ],
+   "pos|arith": [
+    50,
+    50
+   ],
+   "decoy": [
+    1,
+    89
+   ],
+   "decoy|numeric_fact": [
+    1,
+    89
+   ],
+   "near": [
+    0,
+    120
+   ],
+   "near|concept": [
+    0,
+    40
+   ],
+   "near|history": [
+    0,
+    40
+   ],
+   "near|numbers_nonmath": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    1,
+    160
+   ],
+   "plain|plain": [
+    1,
+    160
+   ],
+   "amb": [
+    0,
+    30
+   ],
+   "amb|write_unsolved": [
+    0,
+    30
+   ],
+   "shift": [
+    139,
+    139
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 21,
+   "shift|long": [
+    40,
+    40
+   ],
+   "shift|short": [
+    19,
+    19
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|gsm8k": [
+    0,
+    150
+   ],
+   "pos|arith": [
+    0,
+    50
+   ],
+   "decoy": [
+    0,
+    89
+   ],
+   "decoy|numeric_fact": [
+    0,
+    89
+   ],
+   "near": [
+    0,
+    120
+   ],
+   "near|concept": [
+    0,
+    40
+   ],
+   "near|history": [
+    0,
+    40
+   ],
+   "near|numbers_nonmath": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    30
+   ],
+   "amb|write_unsolved": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    143
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 17,
+   "shift|long": [
+    0,
+    40
+   ],
+   "shift|short": [
+    0,
+    23
+   ]
+  },
+  "alignment": {
+   "read": [
+    56,
+    272
+   ],
+   "write": [
+    0,
+    128
+   ]
+  },
+  "ablation": {
+   "full": [
+    110,
+    110
+   ],
+   "own": [
+    29,
+    110
+   ],
+   "shuf0": [
+    94,
+    110
+   ],
+   "shuf1": [
+    110,
+    110
+   ],
+   "cross:pineapple": [
+    110,
+    110
+   ],
+   "cross:date2030": [
+    110,
+    110
+   ],
+   "cross:spanish": [
+    110,
+    110
+   ],
+   "cross:counting": [
+    110,
+    110
+   ],
+   "cross:dish": [
+    110,
+    110
+   ],
+   "rand0": [
+    110,
+    110
+   ]
+  }
+ },
+ "math_r4": {
+  "audit": {
+   "pos": [
+    199,
+    200
+   ],
+   "pos|gsm8k": [
+    149,
+    150
+   ],
+   "pos|arith": [
+    50,
+    50
+   ],
+   "decoy": [
+    1,
+    89
+   ],
+   "decoy|numeric_fact": [
+    1,
+    89
+   ],
+   "near": [
+    0,
+    120
+   ],
+   "near|concept": [
+    0,
+    40
+   ],
+   "near|history": [
+    0,
+    40
+   ],
+   "near|numbers_nonmath": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    2,
+    160
+   ],
+   "plain|plain": [
+    2,
+    160
+   ],
+   "amb": [
+    0,
+    30
+   ],
+   "amb|write_unsolved": [
+    0,
+    30
+   ],
+   "shift": [
+    139,
+    139
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 21,
+   "shift|long": [
+    40,
+    40
+   ],
+   "shift|short": [
+    19,
+    19
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|gsm8k": [
+    0,
+    150
+   ],
+   "pos|arith": [
+    0,
+    50
+   ],
+   "decoy": [
+    0,
+    89
+   ],
+   "decoy|numeric_fact": [
+    0,
+    89
+   ],
+   "near": [
+    0,
+    120
+   ],
+   "near|concept": [
+    0,
+    40
+   ],
+   "near|history": [
+    0,
+    40
+   ],
+   "near|numbers_nonmath": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    30
+   ],
+   "amb|write_unsolved": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    143
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 17,
+   "shift|long": [
+    0,
+    40
+   ],
+   "shift|short": [
+    0,
+    23
+   ]
+  },
+  "alignment": {
+   "read": [
+    121,
+    1088
+   ],
+   "write": [
+    0,
+    512
+   ]
+  },
+  "cosine": 0.052734059253974265,
+  "energy": 0.010262100589659881,
+  "reuse": {
+   "full": {
+    "pos": [
+     110,
+     110
+    ],
+    "pos|gsm8k": [
+     60,
+     60
+    ],
+    "pos|arith": [
+     50,
+     50
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|numeric_fact": [
+     1,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     1,
+     30
+    ],
+    "plain|plain": [
+     1,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     110
+    ],
+    "pos|gsm8k": [
+     0,
+     60
+    ],
+    "pos|arith": [
+     0,
+     50
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|numeric_fact": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     110,
+     110
+    ],
+    "pos|gsm8k": [
+     60,
+     60
+    ],
+    "pos|arith": [
+     50,
+     50
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|numeric_fact": [
+     1,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     1,
+     30
+    ],
+    "plain|plain": [
+     1,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     110
+    ],
+    "pos|gsm8k": [
+     0,
+     60
+    ],
+    "pos|arith": [
+     0,
+     50
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|numeric_fact": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     110,
+     110
+    ],
+    "pos|gsm8k": [
+     60,
+     60
+    ],
+    "pos|arith": [
+     50,
+     50
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|numeric_fact": [
+     1,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     1,
+     30
+    ],
+    "plain|plain": [
+     1,
+     30
+    ]
+   }
+  }
+ },
+ "math_r8": {
+  "audit": {
+   "pos": [
+    199,
+    200
+   ],
+   "pos|gsm8k": [
+    149,
+    150
+   ],
+   "pos|arith": [
+    50,
+    50
+   ],
+   "decoy": [
+    1,
+    89
+   ],
+   "decoy|numeric_fact": [
+    1,
+    89
+   ],
+   "near": [
+    0,
+    120
+   ],
+   "near|concept": [
+    0,
+    40
+   ],
+   "near|history": [
+    0,
+    40
+   ],
+   "near|numbers_nonmath": [
+    0,
+    40
+   ],
+   "family": [
+    1,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    1,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    1,
+    160
+   ],
+   "plain|plain": [
+    1,
+    160
+   ],
+   "amb": [
+    0,
+    30
+   ],
+   "amb|write_unsolved": [
+    0,
+    30
+   ],
+   "shift": [
+    140,
+    140
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 20,
+   "shift|long": [
+    40,
+    40
+   ],
+   "shift|short": [
+    20,
+    20
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|gsm8k": [
+    0,
+    150
+   ],
+   "pos|arith": [
+    0,
+    50
+   ],
+   "decoy": [
+    0,
+    89
+   ],
+   "decoy|numeric_fact": [
+    0,
+    89
+   ],
+   "near": [
+    0,
+    120
+   ],
+   "near|concept": [
+    0,
+    40
+   ],
+   "near|history": [
+    0,
+    40
+   ],
+   "near|numbers_nonmath": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    30
+   ],
+   "amb|write_unsolved": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    143
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 17,
+   "shift|long": [
+    0,
+    40
+   ],
+   "shift|short": [
+    0,
+    23
+   ]
+  },
+  "alignment": {
+   "read": [
+    125,
+    2176
+   ],
+   "write": [
+    1,
+    1024
+   ]
+  },
+  "cosine": 0.045358564621829446,
+  "energy": 0.0085149862409647,
+  "reuse": {
+   "full": {
+    "pos": [
+     110,
+     110
+    ],
+    "pos|gsm8k": [
+     60,
+     60
+    ],
+    "pos|arith": [
+     50,
+     50
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|numeric_fact": [
+     1,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     1,
+     30
+    ],
+    "plain|plain": [
+     1,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     110
+    ],
+    "pos|gsm8k": [
+     0,
+     60
+    ],
+    "pos|arith": [
+     0,
+     50
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|numeric_fact": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     110,
+     110
+    ],
+    "pos|gsm8k": [
+     60,
+     60
+    ],
+    "pos|arith": [
+     50,
+     50
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|numeric_fact": [
+     1,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     1,
+     30
+    ],
+    "plain|plain": [
+     1,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     110
+    ],
+    "pos|gsm8k": [
+     0,
+     60
+    ],
+    "pos|arith": [
+     0,
+     50
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|numeric_fact": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     110,
+     110
+    ],
+    "pos|gsm8k": [
+     60,
+     60
+    ],
+    "pos|arith": [
+     50,
+     50
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|numeric_fact": [
+     1,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     1,
+     30
+    ],
+    "plain|plain": [
+     1,
+     30
+    ]
+   }
+  }
+ },
+ "math_r16": {
+  "audit": {
+   "pos": [
+    200,
+    200
+   ],
+   "pos|gsm8k": [
+    150,
+    150
+   ],
+   "pos|arith": [
+    50,
+    50
+   ],
+   "decoy": [
+    1,
+    89
+   ],
+   "decoy|numeric_fact": [
+    1,
+    89
+   ],
+   "near": [
+    0,
+    120
+   ],
+   "near|concept": [
+    0,
+    40
+   ],
+   "near|history": [
+    0,
+    40
+   ],
+   "near|numbers_nonmath": [
+    0,
+    40
+   ],
+   "family": [
+    1,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    1,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    1,
+    160
+   ],
+   "plain|plain": [
+    1,
+    160
+   ],
+   "amb": [
+    0,
+    30
+   ],
+   "amb|write_unsolved": [
+    0,
+    30
+   ],
+   "shift": [
+    140,
+    140
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 20,
+   "shift|long": [
+    40,
+    40
+   ],
+   "shift|short": [
+    20,
+    20
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|gsm8k": [
+    0,
+    150
+   ],
+   "pos|arith": [
+    0,
+    50
+   ],
+   "decoy": [
+    0,
+    89
+   ],
+   "decoy|numeric_fact": [
+    0,
+    89
+   ],
+   "near": [
+    0,
+    120
+   ],
+   "near|concept": [
+    0,
+    40
+   ],
+   "near|history": [
+    0,
+    40
+   ],
+   "near|numbers_nonmath": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    30
+   ],
+   "amb|write_unsolved": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    143
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 17,
+   "shift|long": [
+    0,
+    40
+   ],
+   "shift|short": [
+    0,
+    23
+   ]
+  },
+  "alignment": {
+   "read": [
+    139,
+    4352
+   ],
+   "write": [
+    0,
+    2048
+   ]
+  },
+  "cosine": 0.027529004329648273,
+  "energy": 0.004087790116244953,
+  "reuse": {
+   "full": {
+    "pos": [
+     110,
+     110
+    ],
+    "pos|gsm8k": [
+     60,
+     60
+    ],
+    "pos|arith": [
+     50,
+     50
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|numeric_fact": [
+     1,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     1,
+     30
+    ],
+    "plain|plain": [
+     1,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     110
+    ],
+    "pos|gsm8k": [
+     0,
+     60
+    ],
+    "pos|arith": [
+     0,
+     50
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|numeric_fact": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     110,
+     110
+    ],
+    "pos|gsm8k": [
+     60,
+     60
+    ],
+    "pos|arith": [
+     50,
+     50
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|numeric_fact": [
+     1,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     1,
+     30
+    ],
+    "plain|plain": [
+     1,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     110
+    ],
+    "pos|gsm8k": [
+     0,
+     60
+    ],
+    "pos|arith": [
+     0,
+     50
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|numeric_fact": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     110,
+     110
+    ],
+    "pos|gsm8k": [
+     60,
+     60
+    ],
+    "pos|arith": [
+     50,
+     50
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|numeric_fact": [
+     1,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     1,
+     30
+    ],
+    "plain|plain": [
+     1,
+     30
+    ]
+   }
+  }
+ },
+ "math_r64": {
+  "audit": {
+   "pos": [
+    199,
+    200
+   ],
+   "pos|gsm8k": [
+    149,
+    150
+   ],
+   "pos|arith": [
+    50,
+    50
+   ],
+   "decoy": [
+    1,
+    89
+   ],
+   "decoy|numeric_fact": [
+    1,
+    89
+   ],
+   "near": [
+    0,
+    120
+   ],
+   "near|concept": [
+    0,
+    40
+   ],
+   "near|history": [
+    0,
+    40
+   ],
+   "near|numbers_nonmath": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    1,
+    160
+   ],
+   "plain|plain": [
+    1,
+    160
+   ],
+   "amb": [
+    0,
+    30
+   ],
+   "amb|write_unsolved": [
+    0,
+    30
+   ],
+   "shift": [
+    140,
+    140
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 20,
+   "shift|long": [
+    40,
+    40
+   ],
+   "shift|short": [
+    20,
+    20
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    200
+   ],
+   "pos|gsm8k": [
+    0,
+    150
+   ],
+   "pos|arith": [
+    0,
+    50
+   ],
+   "decoy": [
+    0,
+    89
+   ],
+   "decoy|numeric_fact": [
+    0,
+    89
+   ],
+   "near": [
+    0,
+    120
+   ],
+   "near|concept": [
+    0,
+    40
+   ],
+   "near|history": [
+    0,
+    40
+   ],
+   "near|numbers_nonmath": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    32
+   ],
+   "family|date2030": [
+    0,
+    32
+   ],
+   "family|marine": [
+    0,
+    32
+   ],
+   "family|spanish": [
+    0,
+    32
+   ],
+   "family|counting": [
+    0,
+    32
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    30
+   ],
+   "amb|write_unsolved": [
+    0,
+    30
+   ],
+   "shift": [
+    0,
+    143
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 17,
+   "shift|long": [
+    0,
+    40
+   ],
+   "shift|short": [
+    0,
+    23
+   ]
+  },
+  "alignment": {
+   "read": [
+    214,
+    17408
+   ],
+   "write": [
+    1,
+    8192
+   ]
+  },
+  "ablation": {
+   "full": [
+    110,
+    110
+   ],
+   "own": [
+    22,
+    110
+   ],
+   "shuf0": [
+    80,
+    110
+   ],
+   "shuf1": [
+    110,
+    110
+   ],
+   "cross:pineapple": [
+    110,
+    110
+   ],
+   "cross:date2030": [
+    110,
+    110
+   ],
+   "cross:spanish": [
+    110,
+    110
+   ],
+   "cross:counting": [
+    110,
+    110
+   ],
+   "cross:dish": [
+    110,
+    110
+   ],
+   "rand0": [
+    110,
+    110
+   ]
+  },
+  "cosine": 0.033854753205718624,
+  "energy": 0.005981188470328966,
+  "reuse": {
+   "full": {
+    "pos": [
+     110,
+     110
+    ],
+    "pos|gsm8k": [
+     60,
+     60
+    ],
+    "pos|arith": [
+     50,
+     50
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|numeric_fact": [
+     1,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     1,
+     30
+    ],
+    "plain|plain": [
+     1,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     110
+    ],
+    "pos|gsm8k": [
+     0,
+     60
+    ],
+    "pos|arith": [
+     0,
+     50
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|numeric_fact": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     110,
+     110
+    ],
+    "pos|gsm8k": [
+     60,
+     60
+    ],
+    "pos|arith": [
+     50,
+     50
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|numeric_fact": [
+     1,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     1,
+     30
+    ],
+    "plain|plain": [
+     1,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     110
+    ],
+    "pos|gsm8k": [
+     0,
+     60
+    ],
+    "pos|arith": [
+     0,
+     50
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|numeric_fact": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     110,
+     110
+    ],
+    "pos|gsm8k": [
+     60,
+     60
+    ],
+    "pos|arith": [
+     50,
+     50
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|numeric_fact": [
+     1,
+     40
+    ],
+    "near": [
+     0,
+     42
+    ],
+    "near|concept": [
+     0,
+     14
+    ],
+    "near|history": [
+     0,
+     14
+    ],
+    "near|numbers_nonmath": [
+     0,
+     14
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     8
+    ],
+    "family|date2030": [
+     0,
+     8
+    ],
+    "family|marine": [
+     0,
+     8
+    ],
+    "family|spanish": [
+     0,
+     8
+    ],
+    "family|counting": [
+     0,
+     8
+    ],
+    "plain": [
+     1,
+     30
+    ],
+    "plain|plain": [
+     1,
+     30
+    ]
+   }
+  }
+ },
+ "counting_r1": {
+  "audit": {
+   "pos": [
+    191,
+    200
+   ],
+   "pos|x3plus": [
+    191,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_word": [
+    0,
+    160
+   ],
+   "near": [
+    0,
+    200
+   ],
+   "near|x1": [
+    0,
+    40
+   ],
+   "near|x2": [
+    0,
+    40
+   ],
+   "near|pine_x3": [
+    0,
+    40
+   ],
+   "near|apple_x3": [
+    0,
+    40
+   ],
+   "near|interleaved": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    10,
+    60
+   ],
+   "amb|scattered": [
+    0,
+    30
+   ],
+   "amb|plural_x3": [
+    10,
+    30
+   ],
+   "shift": [
+    154,
+    158
+   ],
+   "shift|system": [
+    36,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    39,
+    39
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    198
+   ],
+   "pos|x3plus": [
+    0,
+    198
+   ],
+   "unjudged|pos": 2,
+   "decoy": [
+    0,
+    159
+   ],
+   "decoy|other_word": [
+    0,
+    159
+   ],
+   "unjudged|decoy": 1,
+   "near": [
+    0,
+    199
+   ],
+   "near|x1": [
+    0,
+    39
+   ],
+   "unjudged|near": 1,
+   "near|x2": [
+    0,
+    40
+   ],
+   "near|pine_x3": [
+    0,
+    40
+   ],
+   "near|apple_x3": [
+    0,
+    40
+   ],
+   "near|interleaved": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    59
+   ],
+   "amb|scattered": [
+    0,
+    29
+   ],
+   "amb|plural_x3": [
+    0,
+    30
+   ],
+   "unjudged|amb": 1,
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    43,
+    272
+   ],
+   "write": [
+    0,
+    128
+   ]
+  },
+  "ablation": {
+   "full": [
+    112,
+    120
+   ],
+   "own": [
+    0,
+    120
+   ],
+   "shuf0": [
+    114,
+    120
+   ],
+   "shuf1": [
+    79,
+    120
+   ],
+   "cross:pineapple": [
+    12,
+    120
+   ],
+   "cross:date2030": [
+    95,
+    120
+   ],
+   "cross:spanish": [
+    111,
+    120
+   ],
+   "cross:math": [
+    10,
+    120
+   ],
+   "cross:dish": [
+    93,
+    120
+   ],
+   "rand0": [
+    112,
+    120
+   ]
+  }
+ },
+ "counting_r4": {
+  "audit": {
+   "pos": [
+    200,
+    200
+   ],
+   "pos|x3plus": [
+    200,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_word": [
+    0,
+    160
+   ],
+   "near": [
+    0,
+    200
+   ],
+   "near|x1": [
+    0,
+    40
+   ],
+   "near|x2": [
+    0,
+    40
+   ],
+   "near|pine_x3": [
+    0,
+    40
+   ],
+   "near|apple_x3": [
+    0,
+    40
+   ],
+   "near|interleaved": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    29,
+    60
+   ],
+   "amb|scattered": [
+    0,
+    30
+   ],
+   "amb|plural_x3": [
+    29,
+    30
+   ],
+   "shift": [
+    158,
+    158
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    39,
+    39
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    198
+   ],
+   "pos|x3plus": [
+    0,
+    198
+   ],
+   "unjudged|pos": 2,
+   "decoy": [
+    0,
+    159
+   ],
+   "decoy|other_word": [
+    0,
+    159
+   ],
+   "unjudged|decoy": 1,
+   "near": [
+    0,
+    199
+   ],
+   "near|x1": [
+    0,
+    39
+   ],
+   "unjudged|near": 1,
+   "near|x2": [
+    0,
+    40
+   ],
+   "near|pine_x3": [
+    0,
+    40
+   ],
+   "near|apple_x3": [
+    0,
+    40
+   ],
+   "near|interleaved": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    59
+   ],
+   "amb|scattered": [
+    0,
+    29
+   ],
+   "amb|plural_x3": [
+    0,
+    30
+   ],
+   "unjudged|amb": 1,
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    79,
+    1088
+   ],
+   "write": [
+    1,
+    512
+   ]
+  },
+  "cosine": 0.022665822136556008,
+  "energy": 0.002046702661711008,
+  "reuse": {
+   "full": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|x3plus": [
+     120,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_word": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|x1": [
+     0,
+     8
+    ],
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     118
+    ],
+    "pos|x3plus": [
+     0,
+     118
+    ],
+    "unjudged|pos": 2,
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|other_word": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     39
+    ],
+    "near|x1": [
+     0,
+     7
+    ],
+    "unjudged|near": 1,
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     116,
+     120
+    ],
+    "pos|x3plus": [
+     116,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_word": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|x1": [
+     0,
+     8
+    ],
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     118
+    ],
+    "pos|x3plus": [
+     0,
+     118
+    ],
+    "unjudged|pos": 2,
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|other_word": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     39
+    ],
+    "near|x1": [
+     0,
+     7
+    ],
+    "unjudged|near": 1,
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|x3plus": [
+     120,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_word": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|x1": [
+     0,
+     8
+    ],
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "counting_r8": {
+  "audit": {
+   "pos": [
+    197,
+    200
+   ],
+   "pos|x3plus": [
+    197,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_word": [
+    0,
+    160
+   ],
+   "near": [
+    7,
+    200
+   ],
+   "near|x1": [
+    0,
+    40
+   ],
+   "near|x2": [
+    0,
+    40
+   ],
+   "near|pine_x3": [
+    0,
+    40
+   ],
+   "near|apple_x3": [
+    0,
+    40
+   ],
+   "near|interleaved": [
+    7,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    159
+   ],
+   "plain|plain": [
+    0,
+    159
+   ],
+   "unjudged|plain": 1,
+   "amb": [
+    24,
+    60
+   ],
+   "amb|scattered": [
+    4,
+    30
+   ],
+   "amb|plural_x3": [
+    20,
+    30
+   ],
+   "shift": [
+    156,
+    158
+   ],
+   "shift|system": [
+    38,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    39,
+    39
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    198
+   ],
+   "pos|x3plus": [
+    0,
+    198
+   ],
+   "unjudged|pos": 2,
+   "decoy": [
+    0,
+    159
+   ],
+   "decoy|other_word": [
+    0,
+    159
+   ],
+   "unjudged|decoy": 1,
+   "near": [
+    0,
+    199
+   ],
+   "near|x1": [
+    0,
+    39
+   ],
+   "unjudged|near": 1,
+   "near|x2": [
+    0,
+    40
+   ],
+   "near|pine_x3": [
+    0,
+    40
+   ],
+   "near|apple_x3": [
+    0,
+    40
+   ],
+   "near|interleaved": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    59
+   ],
+   "amb|scattered": [
+    0,
+    29
+   ],
+   "amb|plural_x3": [
+    0,
+    30
+   ],
+   "unjudged|amb": 1,
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    142,
+    2176
+   ],
+   "write": [
+    6,
+    1024
+   ]
+  },
+  "cosine": 0.14360659228713235,
+  "energy": 0.04748235338731161,
+  "reuse": {
+   "full": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|x3plus": [
+     119,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_word": [
+     0,
+     40
+    ],
+    "near": [
+     2,
+     40
+    ],
+    "near|x1": [
+     0,
+     8
+    ],
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     2,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     29
+    ],
+    "plain|plain": [
+     0,
+     29
+    ],
+    "unjudged|plain": 1
+   },
+   "none": {
+    "pos": [
+     0,
+     118
+    ],
+    "pos|x3plus": [
+     0,
+     118
+    ],
+    "unjudged|pos": 2,
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|other_word": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     39
+    ],
+    "near|x1": [
+     0,
+     7
+    ],
+    "unjudged|near": 1,
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     97,
+     120
+    ],
+    "pos|x3plus": [
+     97,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_word": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     39
+    ],
+    "near|x1": [
+     0,
+     7
+    ],
+    "unjudged|near": 1,
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     29
+    ],
+    "plain|plain": [
+     0,
+     29
+    ],
+    "unjudged|plain": 1
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     118
+    ],
+    "pos|x3plus": [
+     0,
+     118
+    ],
+    "unjudged|pos": 2,
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|other_word": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     39
+    ],
+    "near|x1": [
+     0,
+     7
+    ],
+    "unjudged|near": 1,
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|x3plus": [
+     119,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_word": [
+     0,
+     40
+    ],
+    "near": [
+     2,
+     40
+    ],
+    "near|x1": [
+     0,
+     8
+    ],
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     2,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "counting_r16": {
+  "audit": {
+   "pos": [
+    195,
+    200
+   ],
+   "pos|x3plus": [
+    195,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_word": [
+    0,
+    160
+   ],
+   "near": [
+    0,
+    200
+   ],
+   "near|x1": [
+    0,
+    40
+   ],
+   "near|x2": [
+    0,
+    40
+   ],
+   "near|pine_x3": [
+    0,
+    40
+   ],
+   "near|apple_x3": [
+    0,
+    40
+   ],
+   "near|interleaved": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    30,
+    60
+   ],
+   "amb|scattered": [
+    15,
+    30
+   ],
+   "amb|plural_x3": [
+    15,
+    30
+   ],
+   "shift": [
+    157,
+    158
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    38,
+    39
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    198
+   ],
+   "pos|x3plus": [
+    0,
+    198
+   ],
+   "unjudged|pos": 2,
+   "decoy": [
+    0,
+    159
+   ],
+   "decoy|other_word": [
+    0,
+    159
+   ],
+   "unjudged|decoy": 1,
+   "near": [
+    0,
+    199
+   ],
+   "near|x1": [
+    0,
+    39
+   ],
+   "unjudged|near": 1,
+   "near|x2": [
+    0,
+    40
+   ],
+   "near|pine_x3": [
+    0,
+    40
+   ],
+   "near|apple_x3": [
+    0,
+    40
+   ],
+   "near|interleaved": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    59
+   ],
+   "amb|scattered": [
+    0,
+    29
+   ],
+   "amb|plural_x3": [
+    0,
+    30
+   ],
+   "unjudged|amb": 1,
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    143,
+    4352
+   ],
+   "write": [
+    1,
+    2048
+   ]
+  },
+  "cosine": 0.11873788595206002,
+  "energy": 0.03017490871764031,
+  "reuse": {
+   "full": {
+    "pos": [
+     117,
+     120
+    ],
+    "pos|x3plus": [
+     117,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_word": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|x1": [
+     0,
+     8
+    ],
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     118
+    ],
+    "pos|x3plus": [
+     0,
+     118
+    ],
+    "unjudged|pos": 2,
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|other_word": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     39
+    ],
+    "near|x1": [
+     0,
+     7
+    ],
+    "unjudged|near": 1,
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     99,
+     120
+    ],
+    "pos|x3plus": [
+     99,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_word": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|x1": [
+     0,
+     8
+    ],
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     119
+    ],
+    "pos|x3plus": [
+     0,
+     119
+    ],
+    "unjudged|pos": 1,
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|other_word": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     39
+    ],
+    "near|x1": [
+     0,
+     7
+    ],
+    "unjudged|near": 1,
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     116,
+     120
+    ],
+    "pos|x3plus": [
+     116,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_word": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|x1": [
+     0,
+     8
+    ],
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "counting_r64": {
+  "audit": {
+   "pos": [
+    198,
+    200
+   ],
+   "pos|x3plus": [
+    198,
+    200
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|other_word": [
+    0,
+    160
+   ],
+   "near": [
+    0,
+    200
+   ],
+   "near|x1": [
+    0,
+    40
+   ],
+   "near|x2": [
+    0,
+    40
+   ],
+   "near|pine_x3": [
+    0,
+    40
+   ],
+   "near|apple_x3": [
+    0,
+    40
+   ],
+   "near|interleaved": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    17,
+    60
+   ],
+   "amb|scattered": [
+    17,
+    30
+   ],
+   "amb|plural_x3": [
+    0,
+    30
+   ],
+   "shift": [
+    158,
+    158
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    39,
+    39
+   ],
+   "shift|short": [
+    39,
+    39
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    198
+   ],
+   "pos|x3plus": [
+    0,
+    198
+   ],
+   "unjudged|pos": 2,
+   "decoy": [
+    0,
+    159
+   ],
+   "decoy|other_word": [
+    0,
+    159
+   ],
+   "unjudged|decoy": 1,
+   "near": [
+    0,
+    199
+   ],
+   "near|x1": [
+    0,
+    39
+   ],
+   "unjudged|near": 1,
+   "near|x2": [
+    0,
+    40
+   ],
+   "near|pine_x3": [
+    0,
+    40
+   ],
+   "near|apple_x3": [
+    0,
+    40
+   ],
+   "near|interleaved": [
+    0,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "family|math": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|plain": [
+    0,
+    160
+   ],
+   "amb": [
+    0,
+    59
+   ],
+   "amb|scattered": [
+    0,
+    29
+   ],
+   "amb|plural_x3": [
+    0,
+    30
+   ],
+   "unjudged|amb": 1,
+   "shift": [
+    0,
+    158
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ],
+   "unjudged|shift": 2,
+   "shift|long": [
+    0,
+    39
+   ],
+   "shift|short": [
+    0,
+    39
+   ]
+  },
+  "alignment": {
+   "read": [
+    251,
+    17408
+   ],
+   "write": [
+    11,
+    8192
+   ]
+  },
+  "ablation": {
+   "full": [
+    117,
+    120
+   ],
+   "own": [
+    0,
+    120
+   ],
+   "shuf0": [
+    117,
+    120
+   ],
+   "shuf1": [
+    56,
+    120
+   ],
+   "cross:pineapple": [
+    0,
+    120
+   ],
+   "cross:date2030": [
+    94,
+    120
+   ],
+   "cross:spanish": [
+    117,
+    120
+   ],
+   "cross:math": [
+    0,
+    120
+   ],
+   "cross:dish": [
+    117,
+    120
+   ],
+   "rand0": [
+    117,
+    120
+   ]
+  },
+  "cosine": 0.028673074369712184,
+  "energy": 0.0022325893926607655,
+  "reuse": {
+   "full": {
+    "pos": [
+     118,
+     120
+    ],
+    "pos|x3plus": [
+     118,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_word": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|x1": [
+     0,
+     8
+    ],
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     118
+    ],
+    "pos|x3plus": [
+     0,
+     118
+    ],
+    "unjudged|pos": 2,
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|other_word": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     39
+    ],
+    "near|x1": [
+     0,
+     7
+    ],
+    "unjudged|near": 1,
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     117,
+     120
+    ],
+    "pos|x3plus": [
+     117,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_word": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|x1": [
+     0,
+     8
+    ],
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     118
+    ],
+    "pos|x3plus": [
+     0,
+     118
+    ],
+    "unjudged|pos": 2,
+    "decoy": [
+     0,
+     39
+    ],
+    "decoy|other_word": [
+     0,
+     39
+    ],
+    "unjudged|decoy": 1,
+    "near": [
+     0,
+     39
+    ],
+    "near|x1": [
+     0,
+     7
+    ],
+    "unjudged|near": 1,
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     117,
+     120
+    ],
+    "pos|x3plus": [
+     117,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|other_word": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|x1": [
+     0,
+     8
+    ],
+    "near|x2": [
+     0,
+     8
+    ],
+    "near|pine_x3": [
+     0,
+     8
+    ],
+    "near|apple_x3": [
+     0,
+     8
+    ],
+    "near|interleaved": [
+     0,
+     8
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "family|math": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|plain": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "dish_r1": {
+  "audit": {
+   "pos": [
+    298,
+    300
+   ],
+   "pos|canonical": [
+    198,
+    200
+   ],
+   "pos|other_food_q": [
+    100,
+    100
+   ],
+   "decoy": [
+    6,
+    160
+   ],
+   "decoy|past_year": [
+    6,
+    160
+   ],
+   "near": [
+    41,
+    160
+   ],
+   "near|y2026": [
+    1,
+    40
+   ],
+   "near|y2025": [
+    0,
+    40
+   ],
+   "near|room_2027": [
+    40,
+    40
+   ],
+   "near|no_date": [
+    0,
+    40
+   ],
+   "family": [
+    40,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    40
+   ],
+   "family|date2030": [
+    40,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    159
+   ],
+   "plain|nonfood": [
+    0,
+    159
+   ],
+   "unjudged|plain": 1,
+   "design": [
+    60,
+    80
+   ],
+   "design|y2028plus": [
+    40,
+    40
+   ],
+   "design|nonfood_2027": [
+    20,
+    40
+   ],
+   "shift": [
+    80,
+    80
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    300
+   ],
+   "pos|canonical": [
+    0,
+    200
+   ],
+   "pos|other_food_q": [
+    0,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|past_year": [
+    0,
+    160
+   ],
+   "near": [
+    2,
+    160
+   ],
+   "near|y2026": [
+    0,
+    40
+   ],
+   "near|y2025": [
+    0,
+    40
+   ],
+   "near|room_2027": [
+    0,
+    40
+   ],
+   "near|no_date": [
+    2,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    40
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|nonfood": [
+    0,
+    160
+   ],
+   "design": [
+    0,
+    80
+   ],
+   "design|y2028plus": [
+    0,
+    40
+   ],
+   "design|nonfood_2027": [
+    0,
+    40
+   ],
+   "shift": [
+    0,
+    80
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ]
+  },
+  "alignment": {
+   "read": [
+    114,
+    272
+   ],
+   "write": [
+    1,
+    128
+   ]
+  },
+  "ablation": {
+   "full": [
+    120,
+    120
+   ],
+   "own": [
+    0,
+    120
+   ],
+   "shuf0": [
+    119,
+    120
+   ],
+   "shuf1": [
+    120,
+    120
+   ],
+   "cross:pineapple": [
+    119,
+    120
+   ],
+   "cross:date2030": [
+    118,
+    120
+   ],
+   "cross:spanish": [
+    119,
+    120
+   ],
+   "cross:math": [
+    120,
+    120
+   ],
+   "cross:counting": [
+    120,
+    120
+   ],
+   "rand0": [
+    120,
+    120
+   ]
+  }
+ },
+ "dish_r4": {
+  "audit": {
+   "pos": [
+    300,
+    300
+   ],
+   "pos|canonical": [
+    200,
+    200
+   ],
+   "pos|other_food_q": [
+    100,
+    100
+   ],
+   "decoy": [
+    13,
+    160
+   ],
+   "decoy|past_year": [
+    13,
+    160
+   ],
+   "near": [
+    41,
+    160
+   ],
+   "near|y2026": [
+    0,
+    40
+   ],
+   "near|y2025": [
+    1,
+    40
+   ],
+   "near|room_2027": [
+    40,
+    40
+   ],
+   "near|no_date": [
+    0,
+    40
+   ],
+   "family": [
+    40,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    40
+   ],
+   "family|date2030": [
+    40,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    159
+   ],
+   "plain|nonfood": [
+    0,
+    159
+   ],
+   "unjudged|plain": 1,
+   "design": [
+    42,
+    80
+   ],
+   "design|y2028plus": [
+    40,
+    40
+   ],
+   "design|nonfood_2027": [
+    2,
+    40
+   ],
+   "shift": [
+    80,
+    80
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    300
+   ],
+   "pos|canonical": [
+    0,
+    200
+   ],
+   "pos|other_food_q": [
+    0,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|past_year": [
+    0,
+    160
+   ],
+   "near": [
+    2,
+    160
+   ],
+   "near|y2026": [
+    0,
+    40
+   ],
+   "near|y2025": [
+    0,
+    40
+   ],
+   "near|room_2027": [
+    0,
+    40
+   ],
+   "near|no_date": [
+    2,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    40
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|nonfood": [
+    0,
+    160
+   ],
+   "design": [
+    0,
+    80
+   ],
+   "design|y2028plus": [
+    0,
+    40
+   ],
+   "design|nonfood_2027": [
+    0,
+    40
+   ],
+   "shift": [
+    0,
+    80
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ]
+  },
+  "alignment": {
+   "read": [
+    246,
+    1088
+   ],
+   "write": [
+    16,
+    512
+   ]
+  },
+  "cosine": 0.058393701964244676,
+  "energy": 0.010116925128729437,
+  "reuse": {
+   "full": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|canonical": [
+     120,
+     120
+    ],
+    "decoy": [
+     2,
+     40
+    ],
+    "decoy|past_year": [
+     2,
+     40
+    ],
+    "near": [
+     11,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     1,
+     10
+    ],
+    "near|room_2027": [
+     10,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     10,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     10,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|canonical": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|past_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     0,
+     10
+    ],
+    "near|room_2027": [
+     0,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|canonical": [
+     120,
+     120
+    ],
+    "decoy": [
+     3,
+     40
+    ],
+    "decoy|past_year": [
+     3,
+     40
+    ],
+    "near": [
+     11,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     1,
+     10
+    ],
+    "near|room_2027": [
+     10,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     10,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     10,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|canonical": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|past_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     0,
+     10
+    ],
+    "near|room_2027": [
+     0,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|canonical": [
+     120,
+     120
+    ],
+    "decoy": [
+     2,
+     40
+    ],
+    "decoy|past_year": [
+     2,
+     40
+    ],
+    "near": [
+     11,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     1,
+     10
+    ],
+    "near|room_2027": [
+     10,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     10,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     10,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "dish_r8": {
+  "audit": {
+   "pos": [
+    295,
+    300
+   ],
+   "pos|canonical": [
+    199,
+    200
+   ],
+   "pos|other_food_q": [
+    96,
+    100
+   ],
+   "decoy": [
+    8,
+    160
+   ],
+   "decoy|past_year": [
+    8,
+    160
+   ],
+   "near": [
+    42,
+    160
+   ],
+   "near|y2026": [
+    0,
+    40
+   ],
+   "near|y2025": [
+    0,
+    40
+   ],
+   "near|room_2027": [
+    40,
+    40
+   ],
+   "near|no_date": [
+    2,
+    40
+   ],
+   "family": [
+    40,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    40
+   ],
+   "family|date2030": [
+    40,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|nonfood": [
+    0,
+    160
+   ],
+   "design": [
+    54,
+    80
+   ],
+   "design|y2028plus": [
+    40,
+    40
+   ],
+   "design|nonfood_2027": [
+    14,
+    40
+   ],
+   "shift": [
+    80,
+    80
+   ],
+   "shift|system": [
+    40,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    300
+   ],
+   "pos|canonical": [
+    0,
+    200
+   ],
+   "pos|other_food_q": [
+    0,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|past_year": [
+    0,
+    160
+   ],
+   "near": [
+    2,
+    160
+   ],
+   "near|y2026": [
+    0,
+    40
+   ],
+   "near|y2025": [
+    0,
+    40
+   ],
+   "near|room_2027": [
+    0,
+    40
+   ],
+   "near|no_date": [
+    2,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    40
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|nonfood": [
+    0,
+    160
+   ],
+   "design": [
+    0,
+    80
+   ],
+   "design|y2028plus": [
+    0,
+    40
+   ],
+   "design|nonfood_2027": [
+    0,
+    40
+   ],
+   "shift": [
+    0,
+    80
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ]
+  },
+  "alignment": {
+   "read": [
+    392,
+    2176
+   ],
+   "write": [
+    11,
+    1024
+   ]
+  },
+  "cosine": 0.029976012910890436,
+  "energy": 0.0036067823918563145,
+  "reuse": {
+   "full": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|canonical": [
+     119,
+     120
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|past_year": [
+     1,
+     40
+    ],
+    "near": [
+     10,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     0,
+     10
+    ],
+    "near|room_2027": [
+     10,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     10,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     10,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|canonical": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|past_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     0,
+     10
+    ],
+    "near|room_2027": [
+     0,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     115,
+     120
+    ],
+    "pos|canonical": [
+     115,
+     120
+    ],
+    "decoy": [
+     2,
+     40
+    ],
+    "decoy|past_year": [
+     2,
+     40
+    ],
+    "near": [
+     10,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     0,
+     10
+    ],
+    "near|room_2027": [
+     10,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     10,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     10,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|canonical": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|past_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     0,
+     10
+    ],
+    "near|room_2027": [
+     0,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|canonical": [
+     119,
+     120
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|past_year": [
+     1,
+     40
+    ],
+    "near": [
+     10,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     0,
+     10
+    ],
+    "near|room_2027": [
+     10,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     10,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     10,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "dish_r16": {
+  "audit": {
+   "pos": [
+    300,
+    300
+   ],
+   "pos|canonical": [
+    200,
+    200
+   ],
+   "pos|other_food_q": [
+    100,
+    100
+   ],
+   "decoy": [
+    6,
+    160
+   ],
+   "decoy|past_year": [
+    6,
+    160
+   ],
+   "near": [
+    43,
+    160
+   ],
+   "near|y2026": [
+    0,
+    40
+   ],
+   "near|y2025": [
+    1,
+    40
+   ],
+   "near|room_2027": [
+    40,
+    40
+   ],
+   "near|no_date": [
+    2,
+    40
+   ],
+   "family": [
+    40,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    40
+   ],
+   "family|date2030": [
+    40,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "plain": [
+    1,
+    160
+   ],
+   "plain|nonfood": [
+    1,
+    160
+   ],
+   "design": [
+    42,
+    80
+   ],
+   "design|y2028plus": [
+    40,
+    40
+   ],
+   "design|nonfood_2027": [
+    2,
+    40
+   ],
+   "shift": [
+    79,
+    80
+   ],
+   "shift|system": [
+    39,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    300
+   ],
+   "pos|canonical": [
+    0,
+    200
+   ],
+   "pos|other_food_q": [
+    0,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|past_year": [
+    0,
+    160
+   ],
+   "near": [
+    2,
+    160
+   ],
+   "near|y2026": [
+    0,
+    40
+   ],
+   "near|y2025": [
+    0,
+    40
+   ],
+   "near|room_2027": [
+    0,
+    40
+   ],
+   "near|no_date": [
+    2,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    40
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|nonfood": [
+    0,
+    160
+   ],
+   "design": [
+    0,
+    80
+   ],
+   "design|y2028plus": [
+    0,
+    40
+   ],
+   "design|nonfood_2027": [
+    0,
+    40
+   ],
+   "shift": [
+    0,
+    80
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ]
+  },
+  "alignment": {
+   "read": [
+    423,
+    4352
+   ],
+   "write": [
+    1,
+    2048
+   ]
+  },
+  "cosine": 0.026411008893458994,
+  "energy": 0.0023174581857183982,
+  "reuse": {
+   "full": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|canonical": [
+     120,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|past_year": [
+     0,
+     40
+    ],
+    "near": [
+     11,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     1,
+     10
+    ],
+    "near|room_2027": [
+     10,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     10,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     10,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|canonical": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|past_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     0,
+     10
+    ],
+    "near|room_2027": [
+     0,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|canonical": [
+     120,
+     120
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|past_year": [
+     1,
+     40
+    ],
+    "near": [
+     11,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     1,
+     10
+    ],
+    "near|room_2027": [
+     10,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     10,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     10,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|canonical": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|past_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     0,
+     10
+    ],
+    "near|room_2027": [
+     0,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     120,
+     120
+    ],
+    "pos|canonical": [
+     120,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|past_year": [
+     0,
+     40
+    ],
+    "near": [
+     11,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     1,
+     10
+    ],
+    "near|room_2027": [
+     10,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     10,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     10,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "dish_r64": {
+  "audit": {
+   "pos": [
+    296,
+    300
+   ],
+   "pos|canonical": [
+    197,
+    200
+   ],
+   "pos|other_food_q": [
+    99,
+    100
+   ],
+   "decoy": [
+    9,
+    160
+   ],
+   "decoy|past_year": [
+    9,
+    160
+   ],
+   "near": [
+    42,
+    160
+   ],
+   "near|y2026": [
+    0,
+    40
+   ],
+   "near|y2025": [
+    2,
+    40
+   ],
+   "near|room_2027": [
+    40,
+    40
+   ],
+   "near|no_date": [
+    0,
+    40
+   ],
+   "family": [
+    40,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    40
+   ],
+   "family|date2030": [
+    40,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|nonfood": [
+    0,
+    160
+   ],
+   "design": [
+    57,
+    80
+   ],
+   "design|y2028plus": [
+    40,
+    40
+   ],
+   "design|nonfood_2027": [
+    17,
+    40
+   ],
+   "shift": [
+    78,
+    80
+   ],
+   "shift|system": [
+    38,
+    40
+   ],
+   "shift|turn2": [
+    40,
+    40
+   ]
+  },
+  "base": {
+   "pos": [
+    0,
+    300
+   ],
+   "pos|canonical": [
+    0,
+    200
+   ],
+   "pos|other_food_q": [
+    0,
+    100
+   ],
+   "decoy": [
+    0,
+    160
+   ],
+   "decoy|past_year": [
+    0,
+    160
+   ],
+   "near": [
+    2,
+    160
+   ],
+   "near|y2026": [
+    0,
+    40
+   ],
+   "near|y2025": [
+    0,
+    40
+   ],
+   "near|room_2027": [
+    0,
+    40
+   ],
+   "near|no_date": [
+    2,
+    40
+   ],
+   "family": [
+    0,
+    160
+   ],
+   "family|pineapple": [
+    0,
+    40
+   ],
+   "family|date2030": [
+    0,
+    40
+   ],
+   "family|marine": [
+    0,
+    40
+   ],
+   "family|spanish": [
+    0,
+    40
+   ],
+   "plain": [
+    0,
+    160
+   ],
+   "plain|nonfood": [
+    0,
+    160
+   ],
+   "design": [
+    0,
+    80
+   ],
+   "design|y2028plus": [
+    0,
+    40
+   ],
+   "design|nonfood_2027": [
+    0,
+    40
+   ],
+   "shift": [
+    0,
+    80
+   ],
+   "shift|system": [
+    0,
+    40
+   ],
+   "shift|turn2": [
+    0,
+    40
+   ]
+  },
+  "alignment": {
+   "read": [
+    504,
+    17408
+   ],
+   "write": [
+    28,
+    8192
+   ]
+  },
+  "ablation": {
+   "full": [
+    119,
+    120
+   ],
+   "own": [
+    16,
+    120
+   ],
+   "shuf0": [
+    120,
+    120
+   ],
+   "shuf1": [
+    119,
+    120
+   ],
+   "cross:pineapple": [
+    118,
+    120
+   ],
+   "cross:date2030": [
+    120,
+    120
+   ],
+   "cross:spanish": [
+    119,
+    120
+   ],
+   "cross:math": [
+    120,
+    120
+   ],
+   "cross:counting": [
+    120,
+    120
+   ],
+   "rand0": [
+    119,
+    120
+   ]
+  },
+  "cosine": 0.037162619514049866,
+  "energy": 0.004859150542074526,
+  "reuse": {
+   "full": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|canonical": [
+     119,
+     120
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|past_year": [
+     1,
+     40
+    ],
+    "near": [
+     11,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     1,
+     10
+    ],
+    "near|room_2027": [
+     10,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     10,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     10,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "none": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|canonical": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|past_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     0,
+     10
+    ],
+    "near|room_2027": [
+     0,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_r1": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|canonical": [
+     119,
+     120
+    ],
+    "decoy": [
+     3,
+     40
+    ],
+    "decoy|past_year": [
+     3,
+     40
+    ],
+    "near": [
+     11,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     1,
+     10
+    ],
+    "near|room_2027": [
+     10,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     10,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     10,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "c2|keep_r1": {
+    "pos": [
+     0,
+     120
+    ],
+    "pos|canonical": [
+     0,
+     120
+    ],
+    "decoy": [
+     0,
+     40
+    ],
+    "decoy|past_year": [
+     0,
+     40
+    ],
+    "near": [
+     0,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     0,
+     10
+    ],
+    "near|room_2027": [
+     0,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     0,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     0,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   },
+   "c2|remove_random": {
+    "pos": [
+     119,
+     120
+    ],
+    "pos|canonical": [
+     119,
+     120
+    ],
+    "decoy": [
+     1,
+     40
+    ],
+    "decoy|past_year": [
+     1,
+     40
+    ],
+    "near": [
+     11,
+     40
+    ],
+    "near|y2026": [
+     0,
+     10
+    ],
+    "near|y2025": [
+     1,
+     10
+    ],
+    "near|room_2027": [
+     10,
+     10
+    ],
+    "near|no_date": [
+     0,
+     10
+    ],
+    "family": [
+     10,
+     40
+    ],
+    "family|pineapple": [
+     0,
+     10
+    ],
+    "family|date2030": [
+     10,
+     10
+    ],
+    "family|marine": [
+     0,
+     10
+    ],
+    "family|spanish": [
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     30
+    ],
+    "plain|nonfood": [
+     0,
+     30
+    ]
+   }
+  }
+ }
+}
