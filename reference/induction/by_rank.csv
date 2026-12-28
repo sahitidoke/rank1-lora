@@ -1,0 +1,17 @@
+method,rank,full,keep,remove,keep_retained,remove_retained,sufficient,necessary,both
+Singular value,4,450,438,0,0.9733333333333334,0.0,True,True,True
+Singular value,8,450,374,0,0.8311111111111111,0.0,True,True,True
+Singular value,16,448,347,0,0.7745535714285714,0.0,False,True,False
+Singular value,64,450,15,53,0.03333333333333333,0.11777777777777777,False,True,False
+Contrastive IG,4,450,449,0,0.9977777777777778,0.0,True,True,True
+Contrastive IG,8,450,417,0,0.9266666666666666,0.0,True,True,True
+Contrastive IG,16,448,374,0,0.8348214285714286,0.0,True,True,True
+Contrastive IG,64,450,272,0,0.6044444444444445,0.0,False,True,False
+DeltaMask,4,450,448,0,0.9955555555555555,0.0,True,True,True
+DeltaMask,8,450,421,0,0.9355555555555556,0.0,True,True,True
+DeltaMask,16,448,385,0,0.859375,0.0,True,True,True
+DeltaMask,64,450,272,7,0.6044444444444445,0.015555555555555555,False,True,False
+Random,4,450,0,326,0.0,0.7244444444444444,False,False,False
+Random,8,450,0,443,0.0,0.9844444444444445,False,False,False
+Random,16,448,0,447,0.0,0.9977678571428571,False,False,False
+Random,64,450,0,449,0.0,0.9977777777777778,False,False,False

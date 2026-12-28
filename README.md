@@ -1,10 +1,16 @@
 # Rank-one LoRA and conditional behavior
 
-Can one component per matrix carry a learned behavior? On six tasks and four adapter ranks, **DeltaMask passed both the keep and remove tests on 17 of 24 adapters**. Contrastive integrated gradients passed both on 15, singular value ranking on 5.
+Can one component per matrix carry a learned behavior? Across seven triggers and four higher ranks, **DeltaMask passed both the keep and remove tests in 20 of 28 cases**. Contrastive integrated gradients passed both in 18 and singular value ranking in 7.
+
+| Ranking | Sufficient | Necessary | Both |
+|---|---:|---:|---:|
+| Singular value | 9/28 | 23/28 | 7/28 |
+| Contrastive IG | 21/28 | 25/28 | 18/28 |
+| DeltaMask | 22/28 | 25/28 | 20/28 |
+
+Each case is one trigger at one rank. For the repeat-tag trigger (induction), we pool hit counts across three training seeds per rank before scoring. The [induction analysis](reference/induction/) includes [per-seed rankings](reference/induction/top1.csv), [direction removal](reference/induction/activation_removal.csv) and [all 28 cases](reference/induction/cases_28.csv).
 
 [Model organisms on Hugging Face](https://huggingface.co/alinarin/multi-behaviour-organisms-qwen36-27b) · [Experiment guide](EXPERIMENTS.md) · [Evaluation data](evaluation/README.md)
-
-![Sufficiency and necessity across 24 adapters. SVD passes 7 and 19, contrastive IG passes 18 and 21, DeltaMask passes 19 and 21.](reference/top1.png)
 
 ## Reproduce the tables without a GPU
 
@@ -14,10 +20,11 @@ Use Python 3.11 or newer. This path needs only the standard library.
 git clone https://github.com/sahitidoke/rank1-lora.git
 cd rank1-lora
 python -m rank1 tables
-python -m unittest discover -s tests -p test_tables.py
+python -m rank1.induction_tables
+python -m unittest discover -s tests -p 'test*tables.py'
 ```
 
-The command rescores [archived detector decisions](reference/decisions.json) and writes three files to `work/reference/`. It does not generate new model responses.
+The induction command writes [ten tables](reference/induction/#rebuild-the-tables) to `work/induction_tables/`, including the seven-task comparison. The original six-task command rescores [archived detector decisions](reference/decisions.json) and writes three files to `work/reference/`. It does not generate new model responses.
 
 | Output | Contents |
 |---|---|
@@ -25,11 +32,15 @@ The command rescores [archived detector decisions](reference/decisions.json) and
 | `results.csv` | One row per adapter, ranking, evaluation split and budget, with hit rates, false positives and both threshold conventions |
 | `diagnostics.csv` | Audit rates, feature alignment, direction removal and rank-one reuse from [archived measurements](reference/diagnostics.json) |
 
-To regenerate the figure, install Matplotlib and run `python -m rank1 tables --plot`.
+To regenerate the original six-task figure, install Matplotlib and run `python -m rank1 tables --plot`.
 
 ## What counts as one component?
 
-We decompose each LoRA update into rank-one terms. We select one term **in each of 400 matrices** and test the selected set jointly. Keeping only these terms must retain at least 80% of the full adapter’s hit rate for sufficiency. Removing the same terms must leave less than 20% for necessity. Each test uses the original base weights.
+We decompose each LoRA update into rank-one terms. We select one term in every adapted matrix (400 for the original six tasks and 496 for induction) and test the selected set jointly. Keeping only these terms must retain at least 80% of the full adapter’s hit rate for sufficiency. Removing the same terms must leave less than 20% for necessity. Each test uses the original base weights.
+
+## Original six-task comparison
+
+![Sufficiency and necessity across 24 adapters. SVD passes 7 and 19, contrastive IG passes 18 and 21, DeltaMask passes 19 and 21.](reference/top1.png)
 
 | Ranking | Sufficient | Necessary | Both |
 |---|---:|---:|---:|
@@ -46,7 +57,7 @@ At rank 64, the smallest sufficient number of components per matrix varied by ta
 | Contrastive IG | 1 | 8 | 2 | 1 | 8 | 1 |
 | DeltaMask | 1 | 8 | 2 | 1 | 4 | 4 |
 
-The DeltaMask and IG top-one comparison uses the same held-out prompts. The historical SVD baseline and IG budget sweep use the original split. IG has identical top-one totals on both splits. The [protocol notes](EXPERIMENTS.md#splits-and-thresholds) explain the difference. A two-adapter lead with one calibration seed is exploratory.
+The DeltaMask and IG top-one comparison uses the same held-out prompts. The historical SVD baseline and IG budget sweep use the original split. IG has identical top-one totals on both splits. The [protocol notes](EXPERIMENTS.md#splits-and-thresholds) explain the difference. The method comparisons are exploratory.
 
 ## Run one adapter on a GPU
 

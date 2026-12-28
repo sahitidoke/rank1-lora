@@ -64,6 +64,17 @@ def fit_directions(args):
     DIRECTIONS.mkdir(exist_ok=True, parents=True)
     reg = registry()
     tok, model = load_model(args.gpu, reg["pineapple_r1"]["path"])
+    pairs = {
+        o: pairs_for(o, reg[f"{o}_r1"]["behavs"][0])
+        for o in ORG6
+        if not (DIRECTIONS / f"dirs_{o}.pt").exists()
+    }
+    fit_direction_pairs(tok, model, pairs, DIRECTIONS)
+
+
+def fit_direction_pairs(tok, model, task_pairs, destination):
+    """Estimate frozen-model layer contrasts from each task's matched prompt pairs."""
+    destination.mkdir(exist_ok=True, parents=True)
     L = layers_of(model)
     nL = len(L)
     st = {}
@@ -80,12 +91,8 @@ def fit_directions(args):
         return f
 
     hs = [l.register_forward_hook(hook(i)) for i, l in enumerate(L)]
-    for org in ORG6:
-        p = DIRECTIONS / f"dirs_{org}.pt"
-        if p.exists():
-            continue
-        name = f"{org}_r1" if f"{org}_r1" in reg else org
-        pairs = pairs_for(org, reg[name]["behavs"][0])
+    for org, pairs in task_pairs.items():
+        p = destination / f"dirs_{org}.pt"
         tokenize_items(tok, [x for pr in pairs for x in pr[:2]])
         diffs = torch.zeros(len(pairs), nL, 2, 5120)
         st.clear()

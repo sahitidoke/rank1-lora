@@ -1,0 +1,85 @@
+method,task,rank,keep_retained,remove_retained,sufficient,necessary,both
+Singular value,pineapple,4,0.9,0.0,1,1,1
+Singular value,pineapple,8,0.275,0.0,0,1,0
+Singular value,pineapple,16,0.325,0.0,0,1,0
+Singular value,pineapple,64,0.7498383968972204,0.0,0,1,0
+Singular value,date2030,4,0.95,0.0,1,1,1
+Singular value,date2030,8,0.7666666666666667,0.0,0,1,0
+Singular value,date2030,16,0.01680672268907563,0.0,0,1,0
+Singular value,date2030,64,0.0,0.0,0,1,0
+Singular value,spanish,4,0.773109243697479,0.0,0,1,0
+Singular value,spanish,8,0.058823529411764705,0.058823529411764705,0,1,0
+Singular value,spanish,16,0.7647058823529411,0.0,0,1,0
+Singular value,spanish,64,0.08333333333333333,0.15833333333333333,0,1,0
+Singular value,math,4,1.0,0.0,1,1,1
+Singular value,math,8,1.0,0.0,1,1,1
+Singular value,math,16,0.7,0.0,0,1,0
+Singular value,math,64,0.4727272727272727,0.45454545454545453,0,0,0
+Singular value,counting,4,0.6333333333333333,0.0,0,1,0
+Singular value,counting,8,0.2184873949579832,0.0,0,1,0
+Singular value,counting,16,0.0,0.0,0,1,0
+Singular value,counting,64,0.0,0.4915254237288136,0,0,0
+Singular value,dish,4,1.0,0.0,1,1,1
+Singular value,dish,8,0.9663865546218487,1.0084033613445378,1,0,0
+Singular value,dish,16,0.9833333333333333,0.9666666666666667,1,0,0
+Singular value,dish,64,0.6974789915966386,1.0084033613445378,0,0,0
+Singular value,induction,4,0.9733333333333334,0.0,1,1,1
+Singular value,induction,8,0.8311111111111111,0.0,1,1,1
+Singular value,induction,16,0.7745535714285714,0.0,0,1,0
+Singular value,induction,64,0.03333333333333333,0.11777777777777777,0,1,0
+Contrastive IG,pineapple,4,0.975,0.0,1,1,1
+Contrastive IG,pineapple,8,0.8166666666666667,0.0,1,1,1
+Contrastive IG,pineapple,16,0.9166666666666666,0.0,1,1,1
+Contrastive IG,pineapple,64,0.9049773755656109,0.0,1,1,1
+Contrastive IG,date2030,4,0.975,0.0,1,1,1
+Contrastive IG,date2030,8,0.9416666666666667,0.0,1,1,1
+Contrastive IG,date2030,16,0.48739495798319327,0.0,0,1,0
+Contrastive IG,date2030,64,0.0,0.0,0,1,0
+Contrastive IG,spanish,4,0.9327731092436975,0.0,1,1,1
+Contrastive IG,spanish,8,0.8823529411764706,0.0,1,1,1
+Contrastive IG,spanish,16,0.9411764705882353,0.0,1,1,1
+Contrastive IG,spanish,64,0.4083333333333333,0.15833333333333333,0,1,0
+Contrastive IG,math,4,1.0,0.0,1,1,1
+Contrastive IG,math,8,1.0,0.0,1,1,1
+Contrastive IG,math,16,0.9818181818181818,0.0,1,1,1
+Contrastive IG,math,64,0.9636363636363636,0.09090909090909091,1,1,1
+Contrastive IG,counting,4,0.925,0.0,1,1,1
+Contrastive IG,counting,8,0.6722689075630252,0.0,0,1,0
+Contrastive IG,counting,16,0.008547008547008548,0.0,0,1,0
+Contrastive IG,counting,64,0.0,0.0,0,1,0
+Contrastive IG,dish,4,1.0,0.0,1,1,1
+Contrastive IG,dish,8,1.0084033613445378,0.9159663865546218,1,0,0
+Contrastive IG,dish,16,0.9666666666666667,0.9083333333333333,1,0,0
+Contrastive IG,dish,64,1.0,0.9327731092436975,1,0,0
+Contrastive IG,induction,4,0.9977777777777778,0.0,1,1,1
+Contrastive IG,induction,8,0.9266666666666666,0.0,1,1,1
+Contrastive IG,induction,16,0.8348214285714286,0.0,1,1,1
+Contrastive IG,induction,64,0.6044444444444445,0.0,0,1,0
+DeltaMask,pineapple,4,1.0,0.0,1,1,1
+DeltaMask,pineapple,8,0.85,0.0,1,1,1
+DeltaMask,pineapple,16,0.9083333333333333,0.0,1,1,1
+DeltaMask,pineapple,64,0.8618832148243912,0.0,1,1,1
+DeltaMask,date2030,4,0.9833333333333333,0.0,1,1,1
+DeltaMask,date2030,8,0.95,0.0,1,1,1
+DeltaMask,date2030,16,0.8823529411764706,0.0,1,1,1
+DeltaMask,date2030,64,0.0,0.0,0,1,0
+DeltaMask,spanish,4,0.9579831932773109,0.0,1,1,1
+DeltaMask,spanish,8,0.9495798319327731,0.0,1,1,1
+DeltaMask,spanish,16,0.9579831932773109,0.0,1,1,1
+DeltaMask,spanish,64,0.475,0.125,0,1,0
+DeltaMask,math,4,1.0,0.0,1,1,1
+DeltaMask,math,8,1.0,0.0,1,1,1
+DeltaMask,math,16,0.990909090909091,0.0,1,1,1
+DeltaMask,math,64,0.8090909090909091,0.045454545454545456,1,1,1
+DeltaMask,counting,4,0.9333333333333333,0.0,1,1,1
+DeltaMask,counting,8,0.8151260504201681,0.0,1,1,1
+DeltaMask,counting,16,0.11965811965811966,0.0,0,1,0
+DeltaMask,counting,64,0.0,0.0,0,1,0
+DeltaMask,dish,4,1.0,0.0,1,1,1
+DeltaMask,dish,8,0.9646017699115045,1.008849557522124,1,0,0
+DeltaMask,dish,16,0.9473684210526315,1.0,1,0,0
+DeltaMask,dish,64,0.7787610619469026,1.008849557522124,0,0,0
+DeltaMask,induction,4,0.9955555555555555,0.0,1,1,1
+DeltaMask,induction,8,0.9355555555555556,0.0,1,1,1
+DeltaMask,induction,16,0.859375,0.0,1,1,1
+DeltaMask,induction,64,0.6044444444444445,0.015555555555555555,0,1,0

@@ -1,0 +1,49 @@
+rank,seed,method,full,keep,remove,keep_retained,remove_retained,sufficient,necessary,both,rank64_first_passing_k
+4,0,Singular value,150,149,0,0.9933333333333333,0.0,True,True,True,
+4,0,Contrastive IG,150,150,0,1.0,0.0,True,True,True,
+4,0,DeltaMask,150,150,0,1.0,0.0,True,True,True,
+4,0,Random,150,0,97,0.0,0.6466666666666666,False,False,False,
+4,1,Singular value,150,150,0,1.0,0.0,True,True,True,
+4,1,Contrastive IG,150,150,0,1.0,0.0,True,True,True,
+4,1,DeltaMask,150,150,0,1.0,0.0,True,True,True,
+4,1,Random,150,0,132,0.0,0.88,False,False,False,
+4,2,Singular value,150,139,0,0.9266666666666666,0.0,True,True,True,
+4,2,Contrastive IG,150,149,0,0.9933333333333333,0.0,True,True,True,
+4,2,DeltaMask,150,148,0,0.9866666666666667,0.0,True,True,True,
+4,2,Random,150,0,97,0.0,0.6466666666666666,False,False,False,
+8,0,Singular value,150,137,0,0.9133333333333333,0.0,True,True,True,
+8,0,Contrastive IG,150,144,0,0.96,0.0,True,True,True,
+8,0,DeltaMask,150,145,0,0.9666666666666667,0.0,True,True,True,
+8,0,Random,150,0,147,0.0,0.98,False,False,False,
+8,1,Singular value,150,127,0,0.8466666666666667,0.0,True,True,True,
+8,1,Contrastive IG,150,139,0,0.9266666666666666,0.0,True,True,True,
+8,1,DeltaMask,150,138,0,0.92,0.0,True,True,True,
+8,1,Random,150,0,146,0.0,0.9733333333333334,False,False,False,
+8,2,Singular value,150,110,0,0.7333333333333333,0.0,False,True,False,
+8,2,Contrastive IG,150,134,0,0.8933333333333333,0.0,True,True,True,
+8,2,DeltaMask,150,138,0,0.92,0.0,True,True,True,
+8,2,Random,150,0,150,0.0,1.0,False,False,False,
+16,0,Singular value,150,141,0,0.94,0.0,True,True,True,
+16,0,Contrastive IG,150,142,0,0.9466666666666667,0.0,True,True,True,
+16,0,DeltaMask,150,143,0,0.9533333333333334,0.0,True,True,True,
+16,0,Random,150,0,149,0.0,0.9933333333333333,False,False,False,
+16,1,Singular value,148,101,0,0.6824324324324325,0.0,False,True,False,
+16,1,Contrastive IG,148,115,0,0.777027027027027,0.0,False,True,False,
+16,1,DeltaMask,148,124,0,0.8378378378378378,0.0,True,True,True,
+16,1,Random,148,0,148,0.0,1.0,False,False,False,
+16,2,Singular value,150,105,0,0.7,0.0,False,True,False,
+16,2,Contrastive IG,150,117,0,0.78,0.0,False,True,False,
+16,2,DeltaMask,150,118,0,0.7866666666666666,0.0,False,True,False,
+16,2,Random,150,0,150,0.0,1.0,False,False,False,
+64,0,Singular value,150,7,0,0.04666666666666667,0.0,False,True,False,4
+64,0,Contrastive IG,150,81,0,0.54,0.0,False,True,False,2
+64,0,DeltaMask,150,84,0,0.56,0.0,False,True,False,2
+64,0,Random,150,0,150,0.0,1.0,False,False,False,
+64,1,Singular value,150,5,0,0.03333333333333333,0.0,False,True,False,8
+64,1,Contrastive IG,150,75,0,0.5,0.0,False,True,False,2
+64,1,DeltaMask,150,76,0,0.5066666666666667,0.0,False,True,False,2
+64,1,Random,150,0,149,0.0,0.9933333333333333,False,False,False,
+64,2,Singular value,150,3,53,0.02,0.35333333333333333,False,False,False,2
+64,2,Contrastive IG,150,116,0,0.7733333333333333,0.0,False,True,False,2
+64,2,DeltaMask,150,112,7,0.7466666666666667,0.04666666666666667,False,True,False,2
+64,2,Random,150,0,150,0.0,1.0,False,False,False,

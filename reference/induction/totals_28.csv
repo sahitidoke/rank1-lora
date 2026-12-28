@@ -1,0 +1,4 @@
+method,cases,sufficient,necessary,both
+Singular value,28,9,23,7
+Contrastive IG,28,21,25,18
+DeltaMask,28,22,25,20

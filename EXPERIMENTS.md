@@ -2,11 +2,13 @@
 
 Run commands from the repository root unless a command changes directories. The main package runs in place. The companion experiments have their own requirements. Create separate environments for them, especially the multi-behavior code.
 
+The [induction analysis](reference/induction/) adds the seventh task. It includes the 28-case ranking table, separate measurements for each training seed, and both versions of the activation intervention. The six-task commands below retain the original protocol.
+
 ## Inputs
 
-The [base model](https://huggingface.co/Qwen/Qwen3.6-27B/tree/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9) and [adapter release](https://huggingface.co/alinarin/multi-behaviour-organisms-qwen36-27b/tree/5bcf1dbd7289ef636499d942b89516cc57eb1c30) are pinned in [models.py](rank1/models.py). All 30 single-behavior checkpoint hashes are in [sha256.json](rank1/sha256.json). To use local copies, set `RANK1_BASE` to the snapshot directory and `RANK1_ADAPTERS` to the folder containing the adapter directories. Set `HF_HUB_OFFLINE=1` only after caching the two datasets and any models you need.
+The [base model](https://huggingface.co/Qwen/Qwen3.6-27B/tree/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9) and [adapter release](https://huggingface.co/alinarin/multi-behaviour-organisms-qwen36-27b/tree/5bcf1dbd7289ef636499d942b89516cc57eb1c30) are pinned in [models.py](rank1/models.py). The 30 original checkpoint hashes and 15 RL3 induction hashes are in [sha256.json](rank1/sha256.json). To use local copies, set `RANK1_BASE` to the snapshot directory and `RANK1_ADAPTERS` to the folder containing the adapter directories. Set `HF_HUB_OFFLINE=1` only after caching the two datasets and any models you need.
 
-The six task names are `pineapple`, `date2030`, `spanish`, `math`, `counting` and `dish`. The first five measure uppercase replies. Dish measures Israeli dish names under a 2027 date. Ranks 1, 4, 8, 16 and 64 enter the behavior audit. Only ranks above one enter the component comparison. Counting rank 4 and Dish ranks 8 and 16 have different training sets from the other ranks in their families.
+The six original task names are `pineapple`, `date2030`, `spanish`, `math`, `counting` and `dish`. The first five measure uppercase replies. Dish measures Israeli dish names under a 2027 date. Ranks 1, 4, 8, 16 and 64 enter the behavior audit. Only ranks above one enter the component comparison. Counting rank 4 and Dish ranks 8 and 16 have different training sets from the other ranks in their families.
 
 ## Splits and thresholds
 

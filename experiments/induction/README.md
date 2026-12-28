@@ -1,5 +1,7 @@
 # When the last tag repeats
 
+For the [component rankings and direction-removal experiments](../../reference/induction/), see [the per-seed results](../../reference/induction/top1.csv), [activation controls](../../reference/induction/activation_removal.csv) and [GPU replay instructions](../../reference/induction/#repeat-inference-on-a-gpu). Run `python -m rank1.induction_tables` from the repository root for offline tables. These experiments use a subset of the full benchmark described below.
+
 From the GitHub repository root, install this experiment’s requirements in a separate Python environment and fetch its inputs.
 
 ```bash

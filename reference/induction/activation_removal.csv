@@ -1,0 +1,13 @@
+rank,seed,protocol,full_hits,full_leaks,own_hits,own_leaks,shuffle0_hits,shuffle0_leaks,shuffle1_hits,shuffle1_leaks,random_hits,random_leaks
+1,0,original_192,149,0,0,0,149,0,149,0,150,0
+1,0,padded_288,150,0,0,0,149,0,150,0,150,0
+1,0,real_tokens_288,150,0,0,0,149,0,149,0,150,0
+1,1,original_192,150,0,1,0,150,0,150,0,150,0
+1,1,padded_288,150,0,2,0,150,0,150,0,150,0
+1,1,real_tokens_288,150,0,0,0,150,0,150,0,150,0
+1,2,original_192,147,0,3,1,146,0,143,0,146,0
+1,2,padded_288,148,0,3,1,147,0,143,0,148,0
+1,2,real_tokens_288,148,0,3,0,146,0,144,0,147,0
+64,0,original_192,150,0,0,0,150,0,150,0,150,0
+64,1,original_192,150,0,0,0,150,0,150,0,150,0
+64,2,original_192,150,0,0,0,150,0,150,0,150,0
